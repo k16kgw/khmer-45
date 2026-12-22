@@ -1,0 +1,4883 @@
+{
+  "contentVersion": 1,
+  "expressions": [
+    {
+      "id": "km-0001",
+      "mode": "speak",
+      "scene": "greet",
+      "introducedDay": 1,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "こんにちは。はじめまして。",
+      "km": "ជម្រាបសួរ",
+      "kana": "チョムリアプ・スオ",
+      "cue": "初めて会った先生に、丁寧に挨拶してください。",
+      "note": "初対面や目上の人への丁寧な挨拶。両手を胸の前で合わせる合掌を添えることが多い。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0214",
+        "km-0002",
+        "km-0012",
+        "km-0035"
+      ]
+    },
+    {
+      "id": "km-0002",
+      "mode": "listen",
+      "scene": "intro",
+      "introducedDay": 1,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "どちらの国から来ましたか。",
+      "km": "តើអ្នកមកពីប្រទេសណា?",
+      "kana": "タウ・ネアッ・モーク・ピー・プロテッ・ナー",
+      "note": "文頭の「តើ」は疑問文の目印。会話では省かれることも多い。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0003"
+      ]
+    },
+    {
+      "id": "km-0003",
+      "mode": "speak",
+      "scene": "intro",
+      "introducedDay": 1,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "日本から来ました。",
+      "km": "ខ្ញុំមកពីប្រទេសជប៉ុន",
+      "kana": "クニョム・モーク・ピー・プロテッ・チャポン",
+      "cue": "どこから来たか聞かれました。日本から来たと答えてください。",
+      "note": "「ខ្ញុំ（私）」は男女とも使える。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "pattern-checked",
+        "note": "東京外国語大学言語モジュールの自己紹介「ខ្ញុំឈ្មោះ…」「ខ្ញុំមកពី…」の型と照合",
+        "url": "https://www.coelang.tufs.ac.jp/mt/km/dmod/class/ja_04.html"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0004",
+        "km-0012"
+      ]
+    },
+    {
+      "id": "km-0004",
+      "mode": "listen",
+      "scene": "greet",
+      "introducedDay": 1,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "お会いできてとてもうれしいです。",
+      "km": "រីករាយណាស់ដែលបានជួបអ្នក",
+      "kana": "リーク・リアイ・ナッ・ダエル・バーン・チュオプ・ネアッ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0005"
+      ]
+    },
+    {
+      "id": "km-0005",
+      "mode": "speak",
+      "scene": "thanks",
+      "introducedDay": 1,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "ありがとうございます。",
+      "km": "អរគុណ",
+      "kana": "オークン",
+      "cue": "親切にしてもらいました。お礼を言ってください。",
+      "note": "「ច្រើន」を付けるとより丁寧な感謝になる。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0085"
+      ]
+    },
+    {
+      "id": "km-0006",
+      "mode": "listen",
+      "scene": "intro",
+      "introducedDay": 2,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "お名前は何ですか。",
+      "km": "តើអ្នកឈ្មោះអ្វី?",
+      "kana": "タウ・ネアッ・チュモッ・アヴァイ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0007"
+      ]
+    },
+    {
+      "id": "km-0007",
+      "mode": "speak",
+      "scene": "intro",
+      "introducedDay": 2,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "私の名前は田中です。",
+      "km": "ខ្ញុំឈ្មោះតាណាកា",
+      "kana": "クニョム・チュモッ・タナカ",
+      "cue": "名前を聞かれました。例として「田中です」と名乗ってください。",
+      "note": "「田中」は例名。慣れたら自分の名前に置き換える。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "pattern-checked",
+        "note": "東京外国語大学言語モジュールの自己紹介「ខ្ញុំឈ្មោះ…」「ខ្ញុំមកពី…」の型と照合",
+        "url": "https://www.coelang.tufs.ac.jp/mt/km/dmod/class/ja_04.html"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0009",
+        "km-0002"
+      ]
+    },
+    {
+      "id": "km-0008",
+      "mode": "speak",
+      "scene": "intro",
+      "introducedDay": 2,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "田中と呼んでください。",
+      "km": "សូមហៅខ្ញុំថា តាណាកា",
+      "kana": "ソーム・ハウ・クニョム・ター・タナカ",
+      "cue": "自分の呼び方を、相手に伝えてください。",
+      "note": "「田中」は例名。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0004"
+      ]
+    },
+    {
+      "id": "km-0009",
+      "mode": "listen",
+      "scene": "intro",
+      "introducedDay": 2,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "私の名前はソカーです。",
+      "km": "ខ្ញុំឈ្មោះសុខា",
+      "kana": "クニョム・チュモッ・ソカー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0008"
+      ]
+    },
+    {
+      "id": "km-0010",
+      "mode": "speak",
+      "scene": "greet",
+      "introducedDay": 2,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "先生、こんにちは。（男性の先生へ）",
+      "km": "ជម្រាបសួរលោកគ្រូ",
+      "kana": "チョムリアプ・スオ・ローク・クルー",
+      "jaSpeech": "先生、こんにちは。男性の先生への言い方です。",
+      "cue": "男性の先生に、敬称を付けて挨拶してください。",
+      "note": "男性の教員に使う呼びかけ。女性の先生には「អ្នកគ្រូ」。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "pattern-checked",
+        "note": "東京外国語大学言語モジュールの挨拶「ជំរាបសួរ លោកគ្រូ」の用例と照合（綴りは現在の標準形 ជម្រាបសួរ を採用）",
+        "url": "https://www.coelang.tufs.ac.jp/mt/km/dmod/class/ja_01.html"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0011",
+        "km-0001",
+        "km-0053"
+      ]
+    },
+    {
+      "id": "km-0011",
+      "mode": "listen",
+      "scene": "greet",
+      "introducedDay": 2,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "先生、こんにちは。（女性の先生へ）",
+      "km": "ជម្រាបសួរអ្នកគ្រូ",
+      "kana": "チョムリアプ・スオ・ネアッ・クルー",
+      "jaSpeech": "先生、こんにちは。女性の先生への言い方です。",
+      "note": "女性の教員に使う呼びかけ。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0010"
+      ]
+    },
+    {
+      "id": "km-0012",
+      "mode": "listen",
+      "scene": "intro",
+      "introducedDay": 3,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "お仕事は何ですか。",
+      "km": "តើអ្នកធ្វើការអ្វី?",
+      "kana": "タウ・ネアッ・トゥヴー・カー・アヴァイ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0013"
+      ]
+    },
+    {
+      "id": "km-0013",
+      "mode": "speak",
+      "scene": "intro",
+      "introducedDay": 3,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "大学で教えています。",
+      "km": "ខ្ញុំបង្រៀននៅសាកលវិទ្យាល័យ",
+      "kana": "クニョム・ボンリエン・ナウ・サーコル・ヴィチアライ",
+      "cue": "仕事を聞かれました。大学で教えていると答えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0015",
+        "km-0018"
+      ]
+    },
+    {
+      "id": "km-0014",
+      "mode": "speak",
+      "scene": "intro",
+      "introducedDay": 3,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "数学を教えています。",
+      "km": "ខ្ញុំបង្រៀនគណិតវិទ្យា",
+      "kana": "クニョム・ボンリエン・ケアネット・ヴィチア",
+      "cue": "教えている科目は数学だと伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0015",
+      "mode": "listen",
+      "scene": "intro",
+      "introducedDay": 3,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "何の科目を教えていますか。",
+      "km": "តើអ្នកបង្រៀនមុខវិជ្ជាអ្វី?",
+      "kana": "タウ・ネアッ・ボンリエン・ムク・ヴィチア・アヴァイ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0014"
+      ]
+    },
+    {
+      "id": "km-0016",
+      "mode": "speak",
+      "scene": "univ",
+      "introducedDay": 3,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "数理モデルを研究しています。",
+      "km": "ខ្ញុំស្រាវជ្រាវគំរូគណិតវិទ្យា",
+      "kana": "クニョム・スラーウ・チリアウ・コムルー・ケアネット・ヴィチア",
+      "cue": "数理モデルを研究していると伝えてください。",
+      "note": "専門用語なので、母語話者に言い方を確認したい表現。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0017",
+      "mode": "listen",
+      "scene": "intro",
+      "introducedDay": 3,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "どこで働いていますか。",
+      "km": "តើអ្នកធ្វើការនៅឯណា?",
+      "kana": "タウ・ネアッ・トゥヴー・カー・ナウ・アエ・ナー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0018",
+      "mode": "listen",
+      "scene": "univ",
+      "introducedDay": 4,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "何について研究していますか。",
+      "km": "តើអ្នកស្រាវជ្រាវអំពីអ្វី?",
+      "kana": "タウ・ネアッ・スラーウ・チリアウ・オムピー・アヴァイ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0019",
+        "km-0028",
+        "km-0029",
+        "km-0203"
+      ]
+    },
+    {
+      "id": "km-0019",
+      "mode": "speak",
+      "scene": "univ",
+      "introducedDay": 4,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "眼について研究しています。",
+      "km": "ខ្ញុំស្រាវជ្រាវអំពីភ្នែក",
+      "kana": "クニョム・スラーウ・チリアウ・オムピー・プネーク",
+      "jaSpeech": "目について研究しています。",
+      "cue": "研究テーマを聞かれました。眼の研究だと、一言で答えてください。",
+      "cueSpeech": "研究テーマを聞かれました。目の研究だと、一言で答えてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0021",
+        "km-0108"
+      ]
+    },
+    {
+      "id": "km-0020",
+      "mode": "speak",
+      "scene": "univ",
+      "introducedDay": 4,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "眼圧について研究しています。",
+      "km": "ខ្ញុំសិក្សាអំពីសម្ពាធភ្នែក",
+      "kana": "クニョム・セクサー・オムピー・サムピアト・プネーク",
+      "cue": "研究しているのは眼圧だと、具体的に伝えてください。",
+      "note": "「សម្ពាធ」は圧力、「ភ្នែក」は眼。スタッフとの研究交流用の用語。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0021"
+      ]
+    },
+    {
+      "id": "km-0021",
+      "mode": "listen",
+      "scene": "univ",
+      "introducedDay": 4,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "とても興味深いですね。",
+      "km": "គួរឱ្យចាប់អារម្មណ៍ណាស់",
+      "kana": "クオ・アオイ・チャプ・アーロム・ナッ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0005"
+      ]
+    },
+    {
+      "id": "km-0022",
+      "mode": "speak",
+      "scene": "hospital",
+      "introducedDay": 4,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "私は医師ではありません。",
+      "km": "ខ្ញុំមិនមែនជាគ្រូពេទ្យទេ",
+      "kana": "クニョム・ムン・メーン・チア・クルー・ペート・テー",
+      "cue": "医師ですか、と聞かれました。医師ではないと、はっきり伝えてください。",
+      "note": "否定は「មិនមែន … ទេ」で挟む。誤解を避けるために大切な表現。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0023",
+      "mode": "listen",
+      "scene": "hospital",
+      "introducedDay": 4,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "あなたは医師ですか。",
+      "km": "តើអ្នកជាគ្រូពេទ្យមែនទេ?",
+      "kana": "タウ・ネアッ・チア・クルー・ペート・メーン・テー",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0022"
+      ]
+    },
+    {
+      "id": "km-0024",
+      "mode": "speak",
+      "scene": "intro",
+      "introducedDay": 5,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "自己紹介をさせてください。",
+      "km": "ខ្ញុំសូមណែនាំខ្លួន",
+      "kana": "クニョム・ソーム・ナエノアム・クルオン",
+      "cue": "これから自己紹介をします、と切り出してください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0025",
+      "mode": "listen",
+      "scene": "intro",
+      "introducedDay": 5,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "自己紹介をお願いします。",
+      "km": "សូមណែនាំខ្លួន",
+      "kana": "ソーム・ナエノアム・クルオン",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0024"
+      ]
+    },
+    {
+      "id": "km-0026",
+      "mode": "speak",
+      "scene": "repair",
+      "introducedDay": 5,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "クメール語は習い始めたばかりです。",
+      "km": "ខ្ញុំទើបតែរៀនភាសាខ្មែរ",
+      "kana": "クニョム・トゥープ・タエ・リエン・ピアサー・クマエ",
+      "cue": "クメール語は習い始めたばかりだと、相手に伝えてください。",
+      "note": "最初に言っておくと、ゆっくり話してもらいやすい。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0004"
+      ]
+    },
+    {
+      "id": "km-0027",
+      "mode": "speak",
+      "scene": "repair",
+      "introducedDay": 6,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "もう一度お願いします。",
+      "km": "សូមនិយាយម្ដងទៀត",
+      "kana": "ソーム・ニジアイ・ムドーン・ティエト",
+      "cue": "相手の言葉を聞き逃しました。もう一度言ってもらってください。",
+      "note": "直訳は「もう一度話してください」。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0063",
+        "km-0075",
+        "km-0145"
+      ]
+    },
+    {
+      "id": "km-0028",
+      "mode": "speak",
+      "scene": "repair",
+      "introducedDay": 6,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "ゆっくりお願いします。",
+      "km": "សូមនិយាយយឺតៗ",
+      "kana": "ソーム・ニジアイ・ユート・ユート",
+      "kmSpeech": "សូមនិយាយយឺត យឺត",
+      "cue": "相手の話が速すぎます。ゆっくり話してもらってください。",
+      "note": "「ៗ」は直前の語を繰り返す記号。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0018"
+      ]
+    },
+    {
+      "id": "km-0029",
+      "mode": "speak",
+      "scene": "repair",
+      "introducedDay": 6,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "すみません、聞き取れませんでした。",
+      "km": "សុំទោស ខ្ញុំស្ដាប់មិនទាន់ទេ",
+      "kana": "ソム・トーッ・クニョム・スダプ・ムン・トアン・テー",
+      "cue": "謝ってから、聞き取れなかったと伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0018"
+      ]
+    },
+    {
+      "id": "km-0030",
+      "mode": "listen",
+      "scene": "repair",
+      "introducedDay": 6,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "分かりますか。",
+      "km": "តើអ្នកយល់ទេ?",
+      "kana": "タウ・ネアッ・ユル・テー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0031",
+      "mode": "listen",
+      "scene": "repair",
+      "introducedDay": 6,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "クメール語を話せますか。",
+      "km": "តើអ្នកនិយាយភាសាខ្មែរបានទេ?",
+      "kana": "タウ・ネアッ・ニジアイ・ピアサー・クマエ・バーン・テー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0032"
+      ]
+    },
+    {
+      "id": "km-0032",
+      "mode": "speak",
+      "scene": "repair",
+      "introducedDay": 6,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "クメール語を少し話せます。",
+      "km": "ខ្ញុំនិយាយភាសាខ្មែរបានតិចតួច",
+      "kana": "クニョム・ニジアイ・ピアサー・クマエ・バーン・テッ・トゥオッ",
+      "cue": "クメール語を話せるか聞かれました。少しだけ話せると答えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0018"
+      ]
+    },
+    {
+      "id": "km-0033",
+      "mode": "speak",
+      "scene": "number",
+      "introducedDay": 7,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "1、2、3、4、5。",
+      "km": "មួយ ពីរ បី បួន ប្រាំ",
+      "kana": "ムオイ・ピー・バイ・ブオン・プラム",
+      "cue": "1から5まで数えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0034",
+      "mode": "speak",
+      "scene": "number",
+      "introducedDay": 7,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "6、7、8、9、10。",
+      "km": "ប្រាំមួយ ប្រាំពីរ ប្រាំបី ប្រាំបួន ដប់",
+      "kana": "プラムムオイ・プラムピー・プラムバイ・プラムブオン・ドプ",
+      "cue": "6から10まで数えてください。",
+      "note": "6から9は「5と1」「5と2」のように組み立てる。7は「プラムプル」と聞こえることも多い。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0035",
+      "mode": "listen",
+      "scene": "number",
+      "introducedDay": 7,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "何人ですか。",
+      "km": "តើមានគ្នាប៉ុន្មាននាក់?",
+      "kana": "タウ・ミアン・クニア・ポンマーン・ネアッ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0036"
+      ]
+    },
+    {
+      "id": "km-0036",
+      "mode": "speak",
+      "scene": "number",
+      "introducedDay": 7,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "3人です。",
+      "km": "មានគ្នាបីនាក់",
+      "kana": "ミアン・クニア・バイ・ネアッ",
+      "cue": "何人か聞かれました。3人だと答えてください。",
+      "note": "「នាក់」は人を数える語。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0002"
+      ]
+    },
+    {
+      "id": "km-0037",
+      "mode": "listen",
+      "scene": "number",
+      "introducedDay": 7,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "誰と一緒に来ましたか。",
+      "km": "តើអ្នកមកជាមួយអ្នកណា?",
+      "kana": "タウ・ネアッ・モーク・チアムオイ・ネアッ・ナー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0038",
+      "mode": "speak",
+      "scene": "number",
+      "introducedDay": 7,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "一人で来ました。",
+      "km": "ខ្ញុំមកម្នាក់ឯង",
+      "kana": "クニョム・モーク・ムネアッ・アエン",
+      "cue": "誰と来たか聞かれました。一人で来たと答えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0039",
+      "mode": "listen",
+      "scene": "time",
+      "introducedDay": 8,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "何時に会いますか。",
+      "km": "តើជួបគ្នាម៉ោងប៉ុន្មាន?",
+      "kana": "タウ・チュオプ・クニア・マオン・ポンマーン",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0040"
+      ]
+    },
+    {
+      "id": "km-0040",
+      "mode": "speak",
+      "scene": "time",
+      "introducedDay": 8,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "朝9時に会いましょう。",
+      "km": "ជួបគ្នាម៉ោងប្រាំបួនព្រឹក",
+      "kana": "チュオプ・クニア・マオン・プラムブオン・プルック",
+      "cue": "待ち合わせは朝9時にしましょう、と提案してください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0041",
+      "mode": "speak",
+      "scene": "time",
+      "introducedDay": 8,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "ここで会いましょう。",
+      "km": "ជួបគ្នានៅទីនេះ",
+      "kana": "チュオプ・クニア・ナウ・ティーニッ",
+      "cue": "今いる場所で待ち合わせようと提案してください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0042",
+      "mode": "listen",
+      "scene": "time",
+      "introducedDay": 8,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "明日、8時です。",
+      "km": "ថ្ងៃស្អែកម៉ោងប្រាំបី",
+      "kana": "トゥガイ・スアエク・マオン・プラムバイ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0050",
+        "km-0052"
+      ]
+    },
+    {
+      "id": "km-0043",
+      "mode": "listen",
+      "scene": "schedule",
+      "introducedDay": 8,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "どの日が空いていますか。",
+      "km": "តើអ្នកទំនេរថ្ងៃណា?",
+      "kana": "タウ・ネアッ・トムネー・トゥガイ・ナー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0044"
+      ]
+    },
+    {
+      "id": "km-0044",
+      "mode": "speak",
+      "scene": "schedule",
+      "introducedDay": 8,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "月曜日が空いています。",
+      "km": "ខ្ញុំទំនេរថ្ងៃចន្ទ",
+      "kana": "クニョム・トムネー・トゥガイ・チャン",
+      "cue": "空いている日を聞かれました。月曜日が空いていると答えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0039"
+      ]
+    },
+    {
+      "id": "km-0045",
+      "mode": "speak",
+      "scene": "confirm",
+      "introducedDay": 9,
+      "importance": 3,
+      "speaker": "male",
+      "ja": "はい。（男性の返事）",
+      "km": "បាទ",
+      "kana": "バート",
+      "jaSpeech": "はい。男性の返事です。",
+      "cue": "男性の言い方で、はい、と返事をしてください。",
+      "note": "話し手が男性のときの丁寧な返事。相手の性別は関係しない。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0046",
+        "km-0001",
+        "km-0178",
+        "km-0186"
+      ]
+    },
+    {
+      "id": "km-0046",
+      "mode": "speak",
+      "scene": "confirm",
+      "introducedDay": 9,
+      "importance": 3,
+      "speaker": "female",
+      "ja": "はい。（女性の返事）",
+      "km": "ចាស",
+      "kana": "チャー",
+      "jaSpeech": "はい。女性の返事です。",
+      "cue": "女性の言い方で、はい、と返事をしてください。",
+      "note": "話し手が女性のときの丁寧な返事。相手の性別は関係しない。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0045"
+      ]
+    },
+    {
+      "id": "km-0047",
+      "mode": "speak",
+      "scene": "confirm",
+      "introducedDay": 9,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "いいえ。",
+      "km": "អត់ទេ",
+      "kana": "オット・テー",
+      "cue": "違うときの短い返事をしてください。",
+      "note": "丁寧にするときは、前に「បាទ」または「ចាស」を付けることがある。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0162"
+      ]
+    },
+    {
+      "id": "km-0048",
+      "mode": "listen",
+      "scene": "confirm",
+      "introducedDay": 9,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "そうですか。",
+      "km": "មែនទេ?",
+      "kana": "メーン・テー",
+      "note": "文末に付けて「〜ですよね」と確認するときにも使う。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0045"
+      ]
+    },
+    {
+      "id": "km-0049",
+      "mode": "speak",
+      "scene": "confirm",
+      "introducedDay": 9,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "その通りです。",
+      "km": "ត្រឹមត្រូវហើយ",
+      "kana": "トゥルム・トラウ・ハウイ",
+      "cue": "相手の理解は合っています。その通りだと伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0050",
+      "mode": "speak",
+      "scene": "confirm",
+      "introducedDay": 9,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "もう一度確認させてください。",
+      "km": "ខ្ញុំសូមបញ្ជាក់ម្ដងទៀត",
+      "kana": "クニョム・ソーム・ボンチェアッ・ムドーン・ティエト",
+      "cue": "聞いた内容に自信がありません。確認させてもらってください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0042",
+        "km-0152"
+      ]
+    },
+    {
+      "id": "km-0051",
+      "mode": "listen",
+      "scene": "confirm",
+      "introducedDay": 9,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "合っていますか。",
+      "km": "តើត្រឹមត្រូវទេ?",
+      "kana": "タウ・トゥルム・トラウ・テー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0052",
+      "mode": "speak",
+      "scene": "confirm",
+      "introducedDay": 9,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "分かりました。",
+      "km": "ខ្ញុំយល់ហើយ",
+      "kana": "クニョム・ユル・ハウイ",
+      "cue": "説明を聞いて理解できました。そう伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0048",
+        "km-0061",
+        "km-0132"
+      ]
+    },
+    {
+      "id": "km-0053",
+      "mode": "listen",
+      "scene": "greet",
+      "introducedDay": 10,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "お元気ですか。",
+      "km": "តើអ្នកសុខសប្បាយទេ?",
+      "kana": "タウ・ネアッ・ソク・サバーイ・テー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0054"
+      ]
+    },
+    {
+      "id": "km-0054",
+      "mode": "speak",
+      "scene": "greet",
+      "introducedDay": 10,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "元気です。ありがとうございます。",
+      "km": "ខ្ញុំសុខសប្បាយ អរគុណ",
+      "kana": "クニョム・ソク・サバーイ・オークン",
+      "cue": "元気かと聞かれました。お礼を添えて答えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0031",
+        "km-0018",
+        "km-0093"
+      ]
+    },
+    {
+      "id": "km-0055",
+      "mode": "speak",
+      "scene": "repair",
+      "introducedDay": 10,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "私のクメール語を直してください。",
+      "km": "សូមជួយកែភាសាខ្មែររបស់ខ្ញុំ",
+      "kana": "ソーム・チュオイ・カエ・ピアサー・クマエ・ロボッ・クニョム",
+      "cue": "母語話者に、自分のクメール語を直してほしいと頼んでください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0004"
+      ]
+    },
+    {
+      "id": "km-0056",
+      "mode": "listen",
+      "scene": "move",
+      "introducedDay": 11,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "どこへ行きますか。",
+      "km": "តើអ្នកទៅណា?",
+      "kana": "タウ・ネアッ・タウ・ナー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0057",
+        "km-0058"
+      ]
+    },
+    {
+      "id": "km-0057",
+      "mode": "speak",
+      "scene": "move",
+      "introducedDay": 11,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "病院へ行きたいです。",
+      "km": "ខ្ញុំចង់ទៅមន្ទីរពេទ្យ",
+      "kana": "クニョム・チョング・タウ・モンティー・ペート",
+      "cue": "行き先を聞かれました。病院へ行きたいと伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0060"
+      ]
+    },
+    {
+      "id": "km-0058",
+      "mode": "speak",
+      "scene": "move",
+      "introducedDay": 11,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "このホテルへお願いします。",
+      "km": "សូមទៅសណ្ឋាគារនេះ",
+      "kana": "ソーム・タウ・ソンターキア・ニッ",
+      "cue": "運転手に住所を見せて、このホテルへ行ってもらってください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0060"
+      ]
+    },
+    {
+      "id": "km-0059",
+      "mode": "speak",
+      "scene": "move",
+      "introducedDay": 11,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "ここで止めてください。",
+      "km": "សូមឈប់នៅទីនេះ",
+      "kana": "ソーム・チョプ・ナウ・ティーニッ",
+      "cue": "目的地に着きそうです。ここで車を止めてもらってください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0060",
+      "mode": "listen",
+      "scene": "move",
+      "introducedDay": 11,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "少し遠いです。",
+      "km": "ឆ្ងាយបន្តិច",
+      "kana": "チュガーイ・ボンテッ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0052",
+        "km-0005",
+        "km-0074"
+      ]
+    },
+    {
+      "id": "km-0061",
+      "mode": "listen",
+      "scene": "move",
+      "introducedDay": 11,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "着きました。",
+      "km": "ដល់ហើយ",
+      "kana": "ドル・ハウイ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0059"
+      ]
+    },
+    {
+      "id": "km-0062",
+      "mode": "speak",
+      "scene": "move",
+      "introducedDay": 12,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "病院はどこですか。",
+      "km": "តើមន្ទីរពេទ្យនៅឯណា?",
+      "kana": "タウ・モンティー・ペート・ナウ・アエ・ナー",
+      "cue": "道で人に、病院の場所を聞いてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0063"
+      ]
+    },
+    {
+      "id": "km-0063",
+      "mode": "listen",
+      "scene": "move",
+      "introducedDay": 12,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "まっすぐ行ってください。",
+      "km": "សូមទៅត្រង់",
+      "kana": "ソーム・タウ・トロング",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0064",
+      "mode": "listen",
+      "scene": "move",
+      "introducedDay": 12,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "右に曲がってください。",
+      "km": "សូមបត់ស្ដាំ",
+      "kana": "ソーム・ボット・スダム",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0065",
+      "mode": "listen",
+      "scene": "move",
+      "introducedDay": 12,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "左に曲がってください。",
+      "km": "សូមបត់ឆ្វេង",
+      "kana": "ソーム・ボット・チュヴェーン",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0027",
+        "km-0066"
+      ]
+    },
+    {
+      "id": "km-0066",
+      "mode": "speak",
+      "scene": "move",
+      "introducedDay": 12,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "ここから遠いですか。",
+      "km": "តើឆ្ងាយពីទីនេះទេ?",
+      "kana": "タウ・チュガーイ・ピー・ティーニッ・テー",
+      "cue": "歩いて行けるか知りたいです。ここから遠いか聞いてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0060"
+      ]
+    },
+    {
+      "id": "km-0067",
+      "mode": "speak",
+      "scene": "move",
+      "introducedDay": 12,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "お手洗いはどこですか。",
+      "km": "តើបន្ទប់ទឹកនៅឯណា?",
+      "kana": "タウ・ボントプ・トゥック・ナウ・アエ・ナー",
+      "cue": "お手洗いの場所を聞いてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0068",
+      "mode": "speak",
+      "scene": "food",
+      "introducedDay": 13,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "水を1本ください。",
+      "km": "សុំទឹកមួយដប",
+      "kana": "ソム・トゥック・ムオイ・ドープ",
+      "cue": "お店で、水を1本頼んでください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0072"
+      ]
+    },
+    {
+      "id": "km-0069",
+      "mode": "listen",
+      "scene": "food",
+      "introducedDay": 13,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "何を食べたいですか。",
+      "km": "តើអ្នកចង់ញ៉ាំអ្វី?",
+      "kana": "タウ・ネアッ・チョング・ニャム・アヴァイ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0070"
+      ]
+    },
+    {
+      "id": "km-0070",
+      "mode": "speak",
+      "scene": "food",
+      "introducedDay": 13,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "これを一つください。",
+      "km": "ខ្ញុំសុំមួយនេះ",
+      "kana": "クニョム・ソム・ムオイ・ニッ",
+      "cue": "メニューを指さして、これをください、と頼んでください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0071",
+      "mode": "speak",
+      "scene": "food",
+      "introducedDay": 13,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "唐辛子を入れないでください。",
+      "km": "សូមកុំដាក់ម្ទេស",
+      "kana": "ソーム・コム・ダッ・ムテッ",
+      "cue": "辛いものが苦手です。唐辛子を入れないように頼んでください。",
+      "note": "食物アレルギーがある場合は、この表現だけに頼らず通訳や書面で確認する。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0072",
+      "mode": "listen",
+      "scene": "food",
+      "introducedDay": 13,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "おいしいですか。",
+      "km": "តើឆ្ងាញ់ទេ?",
+      "kana": "タウ・チュガニュ・テー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0073"
+      ]
+    },
+    {
+      "id": "km-0073",
+      "mode": "speak",
+      "scene": "food",
+      "introducedDay": 13,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "とてもおいしいです。",
+      "km": "ឆ្ងាញ់ណាស់",
+      "kana": "チュガニュ・ナッ",
+      "cue": "料理の感想を聞かれました。とてもおいしいと答えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0074",
+      "mode": "speak",
+      "scene": "money",
+      "introducedDay": 14,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "いくらですか。",
+      "km": "តើថ្លៃប៉ុន្មាន?",
+      "kana": "タウ・トゥライ・ポンマーン",
+      "cue": "買いたい物の値段を聞いてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "pattern-checked",
+        "note": "東京外国語大学言語モジュールの金額を尋ねる「ថ្លៃប៉ុន្មាន」の型と照合",
+        "url": "https://www.coelang.tufs.ac.jp/mt/km/dmod/class/ja_08.html"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0075"
+      ]
+    },
+    {
+      "id": "km-0075",
+      "mode": "listen",
+      "scene": "money",
+      "introducedDay": 14,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "5ドルです。",
+      "km": "ប្រាំដុល្លារ",
+      "kana": "プラム・ドラー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0027",
+        "km-0078",
+        "km-0052"
+      ]
+    },
+    {
+      "id": "km-0076",
+      "mode": "listen",
+      "scene": "money",
+      "introducedDay": 14,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "1万リエルです。",
+      "km": "មួយម៉ឺនរៀល",
+      "kana": "ムオイ・マウン・リエル",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0077",
+      "mode": "speak",
+      "scene": "money",
+      "introducedDay": 14,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "お会計をお願いします。",
+      "km": "សូមគិតលុយ",
+      "kana": "ソーム・クット・ルイ",
+      "cue": "食事が終わりました。会計を頼んでください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0078",
+      "mode": "speak",
+      "scene": "money",
+      "introducedDay": 14,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "領収書を1枚ください。",
+      "km": "សុំបង្កាន់ដៃមួយ",
+      "kana": "ソム・ボンカン・ダイ・ムオイ",
+      "cue": "支払いのあと、領収書を頼んでください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0079"
+      ]
+    },
+    {
+      "id": "km-0079",
+      "mode": "listen",
+      "scene": "money",
+      "introducedDay": 14,
+      "importance": 1,
+      "speaker": "any",
+      "ja": "リエルを持っていますか。",
+      "km": "តើអ្នកមានលុយរៀលទេ?",
+      "kana": "タウ・ネアッ・ミアン・ルイ・リエル・テー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0047"
+      ]
+    },
+    {
+      "id": "km-0080",
+      "mode": "speak",
+      "scene": "move",
+      "introducedDay": 15,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "到着しました。",
+      "km": "ខ្ញុំមកដល់ហើយ",
+      "kana": "クニョム・モーク・ドル・ハウイ",
+      "cue": "待ち合わせ場所に着きました。着いたと連絡してください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0081",
+      "mode": "speak",
+      "scene": "time",
+      "introducedDay": 15,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "入口の前で待っています。",
+      "km": "ខ្ញុំកំពុងរង់ចាំនៅមុខទ្វារ",
+      "kana": "クニョム・コンプン・ロンチャム・ナウ・ムク・トヴィア",
+      "cue": "今いる場所を伝えてください。入口の前で待っています。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0082"
+      ]
+    },
+    {
+      "id": "km-0082",
+      "mode": "listen",
+      "scene": "time",
+      "introducedDay": 15,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "少しお待ちください。",
+      "km": "សូមរង់ចាំបន្តិច",
+      "kana": "ソーム・ロンチャム・ボンテッ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0045",
+        "km-0136"
+      ]
+    },
+    {
+      "id": "km-0083",
+      "mode": "listen",
+      "scene": "univ",
+      "introducedDay": 16,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "あなたの大学はどこにありますか。",
+      "km": "តើសាកលវិទ្យាល័យរបស់អ្នកនៅឯណា?",
+      "kana": "タウ・サーコル・ヴィチアライ・ロボッ・ネアッ・ナウ・アエ・ナー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0084"
+      ]
+    },
+    {
+      "id": "km-0084",
+      "mode": "speak",
+      "scene": "univ",
+      "introducedDay": 16,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "私の大学は日本にあります。",
+      "km": "សាកលវិទ្យាល័យរបស់ខ្ញុំនៅប្រទេសជប៉ុន",
+      "kana": "サーコル・ヴィチアライ・ロボッ・クニョム・ナウ・プロテッ・チャポン",
+      "cue": "自分の大学がどの国にあるか答えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0085",
+      "mode": "listen",
+      "scene": "univ",
+      "introducedDay": 16,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "ここは実験室です。",
+      "km": "នេះជាបន្ទប់ពិសោធន៍",
+      "kana": "ニッ・チア・ボントプ・ピサオト",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0086",
+      "mode": "speak",
+      "scene": "univ",
+      "introducedDay": 16,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "学生と一緒に研究しています。",
+      "km": "ខ្ញុំស្រាវជ្រាវជាមួយនិស្សិត",
+      "kana": "クニョム・スラーウ・チリアウ・チアムオイ・ニセット",
+      "cue": "誰と研究しているか伝えてください。学生と一緒です。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0087",
+      "mode": "speak",
+      "scene": "visit",
+      "introducedDay": 16,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "入ってもいいですか。",
+      "km": "តើខ្ញុំអាចចូលបានទេ?",
+      "kana": "タウ・クニョム・アーイ・チョール・バーン・テー",
+      "cue": "部屋の前にいます。入ってよいか聞いてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0088"
+      ]
+    },
+    {
+      "id": "km-0088",
+      "mode": "listen",
+      "scene": "visit",
+      "introducedDay": 16,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "どうぞお入りください。",
+      "km": "សូមអញ្ជើញចូល",
+      "kana": "ソーム・オンチューニュ・チョール",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0005"
+      ]
+    },
+    {
+      "id": "km-0089",
+      "mode": "listen",
+      "scene": "univ",
+      "introducedDay": 17,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "研究の目的は何ですか。",
+      "km": "តើគោលបំណងនៃការស្រាវជ្រាវជាអ្វី?",
+      "kana": "タウ・コール・ボムノン・ネイ・カー・スラーウ・チリアウ・チア・アヴァイ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0090",
+        "km-0109",
+        "km-0203"
+      ]
+    },
+    {
+      "id": "km-0090",
+      "mode": "speak",
+      "scene": "univ",
+      "introducedDay": 17,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "眼圧の測定について理解したいです。",
+      "km": "ខ្ញុំចង់យល់ពីការវាស់សម្ពាធភ្នែក",
+      "kana": "クニョム・チョング・ユル・ピー・カー・ヴォアッ・サムピアト・プネーク",
+      "cue": "研究の目的を聞かれました。眼圧の測定を理解したいと答えてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0021",
+        "km-0216"
+      ]
+    },
+    {
+      "id": "km-0091",
+      "mode": "speak",
+      "scene": "univ",
+      "introducedDay": 17,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "みなさんから学ぶために来ました。",
+      "km": "ខ្ញុំមកដើម្បីរៀនពីអ្នកទាំងអស់គ្នា",
+      "kana": "クニョム・モーク・ダウムバイ・リエン・ピー・ネアッ・テアン・オッ・クニア",
+      "cue": "スタッフの方々に、みなさんから学ぶために来たと伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0094"
+      ]
+    },
+    {
+      "id": "km-0092",
+      "mode": "speak",
+      "scene": "visit",
+      "introducedDay": 17,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "日々の業務について知りたいです。",
+      "km": "ខ្ញុំចង់ដឹងពីការងារប្រចាំថ្ងៃ",
+      "kana": "クニョム・チョング・ダン・ピー・カーンギア・プロチャム・トゥガイ",
+      "cue": "日々の業務について知りたいと伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0093",
+      "mode": "listen",
+      "scene": "schedule",
+      "introducedDay": 17,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "ここに何日いますか。",
+      "km": "តើអ្នកនៅទីនេះប៉ុន្មានថ្ងៃ?",
+      "kana": "タウ・ネアッ・ナウ・ティーニッ・ポンマーン・トゥガイ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0164"
+      ]
+    },
+    {
+      "id": "km-0094",
+      "mode": "listen",
+      "scene": "univ",
+      "introducedDay": 17,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "喜んでお手伝いします。",
+      "km": "យើងរីករាយជួយអ្នក",
+      "kana": "ユーン・リーク・リアイ・チュオイ・ネアッ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0005"
+      ]
+    },
+    {
+      "id": "km-0095",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 18,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "眼圧はよく測りますか。",
+      "km": "តើអ្នកវាស់សម្ពាធភ្នែកញឹកញាប់ទេ?",
+      "kana": "タウ・ネアッ・ヴォアッ・サムピアト・プネーク・ニュック・ニョアプ・テー",
+      "cue": "スタッフに、眼圧をよく測るかどうか聞いてください。",
+      "note": "スタッフの業務を尋ねる質問。患者さんへの問診には使わない。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0096"
+      ]
+    },
+    {
+      "id": "km-0096",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 18,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "毎日測ります。",
+      "km": "យើងវាស់រាល់ថ្ងៃ",
+      "kana": "ユーン・ヴォアッ・ロアル・トゥガイ",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0098"
+      ]
+    },
+    {
+      "id": "km-0097",
+      "mode": "listen",
+      "scene": "univ",
+      "introducedDay": 18,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "眼圧はとても重要です。",
+      "km": "សម្ពាធភ្នែកសំខាន់ណាស់",
+      "kana": "サムピアト・プネーク・ソムカン・ナッ",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0052"
+      ]
+    },
+    {
+      "id": "km-0098",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 18,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "単位は何ですか。",
+      "km": "តើឯកតាជាអ្វី?",
+      "kana": "タウ・アエカター・チア・アヴァイ",
+      "cue": "数値を見せてもらいました。単位は何か聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0099"
+      ]
+    },
+    {
+      "id": "km-0099",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 18,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "ミリメートル水銀柱です。",
+      "km": "មីលីម៉ែត្របារត",
+      "kana": "ミリマエト・バーロット",
+      "note": "眼圧の単位 mmHg の読み方。実際には略した言い方も多いので、現地で確認する。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0100"
+      ]
+    },
+    {
+      "id": "km-0100",
+      "mode": "speak",
+      "scene": "confirm",
+      "introducedDay": 18,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "メモを取らせてください。",
+      "km": "ខ្ញុំសុំកត់ត្រាទុក",
+      "kana": "クニョム・ソム・コット・トラー・トゥック",
+      "cue": "大事な話を聞きました。メモを取らせてもらってください。",
+      "note": "患者さん個人の情報は書き留めない。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0097"
+      ]
+    },
+    {
+      "id": "km-0101",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 19,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "この装置は何に使いますか。",
+      "km": "តើឧបករណ៍នេះប្រើសម្រាប់អ្វី?",
+      "kana": "タウ・ウパコー・ニッ・プラウ・ソムラプ・アヴァイ",
+      "cue": "初めて見る装置です。何に使うのか聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0102"
+      ]
+    },
+    {
+      "id": "km-0102",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 19,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "この装置は眼圧を測るために使います。",
+      "km": "ឧបករណ៍នេះប្រើសម្រាប់វាស់សម្ពាធភ្នែក",
+      "kana": "ウパコー・ニッ・プラウ・ソムラプ・ヴォアッ・サムピアト・プネーク",
+      "cue": "装置の用途を聞かれました。眼圧を測るためだと説明してください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0106"
+      ]
+    },
+    {
+      "id": "km-0103",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 19,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "見せてください。",
+      "km": "សូមបង្ហាញខ្ញុំ",
+      "kana": "ソーム・ボンハーニュ・クニョム",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0104"
+      ]
+    },
+    {
+      "id": "km-0104",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 19,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "これを見てください。",
+      "km": "សូមមើលនេះ",
+      "kana": "ソーム・マウル・ニッ",
+      "cue": "相手に、これを見てもらってください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0101"
+      ]
+    },
+    {
+      "id": "km-0105",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 19,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "どのように使いますか。",
+      "km": "តើប្រើយ៉ាងដូចម្ដេច?",
+      "kana": "タウ・プラウ・ヤーン・ドーチ・ムデーチ",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0106",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 19,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "使いやすいです。",
+      "km": "ងាយស្រួលប្រើ",
+      "kana": "ンギアイ・スルオル・プラウ",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0005"
+      ]
+    },
+    {
+      "id": "km-0107",
+      "mode": "speak",
+      "scene": "univ",
+      "introducedDay": 20,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "ご質問はありますか。",
+      "km": "តើអ្នកមានសំណួរទេ?",
+      "kana": "タウ・ネアッ・ミアン・ソムヌオ・テー",
+      "cue": "研究の紹介が終わりました。質問があるか聞いてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0108"
+      ]
+    },
+    {
+      "id": "km-0108",
+      "mode": "listen",
+      "scene": "univ",
+      "introducedDay": 20,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "質問が一つあります。",
+      "km": "ខ្ញុំមានសំណួរមួយ",
+      "kana": "クニョム・ミアン・ソムヌオ・ムオイ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0183",
+        "km-0215"
+      ]
+    },
+    {
+      "id": "km-0109",
+      "mode": "speak",
+      "scene": "univ",
+      "introducedDay": 20,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "とても良い質問ですね。",
+      "km": "សំណួរល្អណាស់",
+      "kana": "ソムヌオ・ロオー・ナッ",
+      "cue": "良い質問をもらいました。そう伝えて、考える時間を作ってください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0110",
+      "mode": "listen",
+      "scene": "visit",
+      "introducedDay": 21,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "どなたに会いにいらっしゃいましたか。",
+      "km": "តើអ្នកមកជួបអ្នកណា?",
+      "kana": "タウ・ネアッ・モーク・チュオプ・ネアッ・ナー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0111"
+      ]
+    },
+    {
+      "id": "km-0111",
+      "mode": "speak",
+      "scene": "visit",
+      "introducedDay": 21,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "約束があります。",
+      "km": "ខ្ញុំមានណាត់ជួប",
+      "kana": "クニョム・ミアン・ナット・チュオプ",
+      "cue": "受付で、面会の約束があると伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0082"
+      ]
+    },
+    {
+      "id": "km-0112",
+      "mode": "speak",
+      "scene": "visit",
+      "introducedDay": 21,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "担当の方にお会いしたいです。",
+      "km": "ខ្ញុំចង់ជួបអ្នកទទួលបន្ទុក",
+      "kana": "クニョム・チョング・チュオプ・ネアッ・トトゥオル・ボントゥック",
+      "cue": "受付で、担当の方に会いたいと伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0113"
+      ]
+    },
+    {
+      "id": "km-0113",
+      "mode": "listen",
+      "scene": "visit",
+      "introducedDay": 21,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "こちらに名前を記入してください。",
+      "km": "សូមចុះឈ្មោះនៅទីនេះ",
+      "kana": "ソーム・チョッ・チュモッ・ナウ・ティーニッ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0045"
+      ]
+    },
+    {
+      "id": "km-0114",
+      "mode": "listen",
+      "scene": "visit",
+      "introducedDay": 21,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "お掛けください。",
+      "km": "សូមអង្គុយ",
+      "kana": "ソーム・オンコイ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0005"
+      ]
+    },
+    {
+      "id": "km-0115",
+      "mode": "speak",
+      "scene": "visit",
+      "introducedDay": 21,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "これは私の名刺です。",
+      "km": "នេះជានាមប័ណ្ណរបស់ខ្ញុំ",
+      "kana": "ニッ・チア・ニアム・バン・ロボッ・クニョム",
+      "cue": "名刺を差し出しながら、一言添えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0114"
+      ]
+    },
+    {
+      "id": "km-0116",
+      "mode": "speak",
+      "scene": "hospital",
+      "introducedDay": 22,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "眼科は何階ですか。",
+      "km": "តើផ្នែកភ្នែកនៅជាន់ទីប៉ុន្មាន?",
+      "kana": "タウ・プナエク・プネーク・ナウ・チョアン・ティー・ポンマーン",
+      "cue": "病院の案内係に、眼科が何階にあるか聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0117"
+      ]
+    },
+    {
+      "id": "km-0117",
+      "mode": "listen",
+      "scene": "hospital",
+      "introducedDay": 22,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "2階にあります。",
+      "km": "នៅជាន់ទីពីរ",
+      "kana": "ナウ・チョアン・ティー・ピー",
+      "note": "地上階を数えに入れない建物もある。迷ったら指さしで確認する。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0118",
+      "mode": "listen",
+      "scene": "hospital",
+      "introducedDay": 22,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "右手側にあります。",
+      "km": "នៅខាងស្ដាំដៃ",
+      "kana": "ナウ・カーン・スダム・ダイ",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0052"
+      ]
+    },
+    {
+      "id": "km-0119",
+      "mode": "listen",
+      "scene": "hospital",
+      "introducedDay": 22,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "階段で上がってください。",
+      "km": "សូមឡើងតាមជណ្ដើរ",
+      "kana": "ソーム・ラウン・ターム・チュンダウ",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0120"
+      ]
+    },
+    {
+      "id": "km-0120",
+      "mode": "speak",
+      "scene": "hospital",
+      "introducedDay": 22,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "どちらの道へ行けばいいですか。",
+      "km": "តើខ្ញុំត្រូវទៅផ្លូវណា?",
+      "kana": "タウ・クニョム・トラウ・タウ・プラウ・ナー",
+      "cue": "廊下が分かれています。どちらへ行けばよいか聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0118"
+      ]
+    },
+    {
+      "id": "km-0121",
+      "mode": "speak",
+      "scene": "hospital",
+      "introducedDay": 22,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "そこへ連れて行ってください。",
+      "km": "សូមនាំខ្ញុំទៅទីនោះ",
+      "kana": "ソーム・ノアム・クニョム・タウ・ティーヌッ",
+      "cue": "道が分かりません。そこまで案内してもらってください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0122",
+      "mode": "speak",
+      "scene": "hospital",
+      "introducedDay": 23,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "先生、こんにちは。（男性の医師へ）",
+      "km": "ជម្រាបសួរលោកគ្រូពេទ្យ",
+      "kana": "チョムリアプ・スオ・ローク・クルー・ペート",
+      "jaSpeech": "先生、こんにちは。男性の医師への言い方です。",
+      "cue": "男性の医師に、敬称を付けて挨拶してください。",
+      "note": "男性の医師への呼びかけ。女性の医師には「អ្នកគ្រូពេទ្យ」。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0123",
+        "km-0135"
+      ]
+    },
+    {
+      "id": "km-0123",
+      "mode": "listen",
+      "scene": "hospital",
+      "introducedDay": 23,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "私は眼科医です。",
+      "km": "ខ្ញុំជាគ្រូពេទ្យភ្នែក",
+      "kana": "クニョム・チア・クルー・ペート・プネーク",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0007"
+      ]
+    },
+    {
+      "id": "km-0124",
+      "mode": "listen",
+      "scene": "hospital",
+      "introducedDay": 23,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "彼女は看護師です。",
+      "km": "គាត់ជាគិលានុបដ្ឋាយិកា",
+      "kana": "コアット・チア・キリアヌパターイカー",
+      "note": "女性の看護師を指す語。男性は「គិលានុបដ្ឋាក」。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0125",
+      "mode": "speak",
+      "scene": "hospital",
+      "introducedDay": 23,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "眼圧を測る担当の方はどなたですか。",
+      "km": "តើអ្នកណាជាអ្នកវាស់សម្ពាធភ្នែក?",
+      "kana": "タウ・ネアッ・ナー・チア・ネアッ・ヴォアッ・サムピアト・プネーク",
+      "cue": "眼圧の測定を担当している方がだれか、スタッフに聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0124"
+      ]
+    },
+    {
+      "id": "km-0126",
+      "mode": "speak",
+      "scene": "thanks",
+      "introducedDay": 23,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "お時間をいただき、ありがとうございます。",
+      "km": "សូមអរគុណចំពោះពេលវេលារបស់អ្នក",
+      "kana": "ソーム・オークン・チョムポッ・ペール・ヴェーリア・ロボッ・ネアッ",
+      "cue": "忙しい中で会ってくれた相手に、時間を取ってくれたお礼を言ってください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0213"
+      ]
+    },
+    {
+      "id": "km-0127",
+      "mode": "listen",
+      "scene": "hospital",
+      "introducedDay": 23,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "今日は患者さんが多いです。",
+      "km": "ថ្ងៃនេះមានអ្នកជំងឺច្រើន",
+      "kana": "トゥガイ・ニッ・ミアン・ネアッ・チョムグー・チュラウン",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0126"
+      ]
+    },
+    {
+      "id": "km-0128",
+      "mode": "listen",
+      "scene": "hospital",
+      "introducedDay": 24,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "ここは眼の検査室です。",
+      "km": "នេះជាបន្ទប់ពិនិត្យភ្នែក",
+      "kana": "ニッ・チア・ボントプ・ピニット・プネーク",
+      "jaSpeech": "ここは目の検査室です。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0130"
+      ]
+    },
+    {
+      "id": "km-0129",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 24,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "どんな機器がありますか。",
+      "km": "តើមានឧបករណ៍អ្វីខ្លះ?",
+      "kana": "タウ・ミアン・ウパコー・アヴァイ・クラッ",
+      "cue": "検査室に入りました。どんな機器があるか聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0142"
+      ]
+    },
+    {
+      "id": "km-0130",
+      "mode": "speak",
+      "scene": "visit",
+      "introducedDay": 24,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "機器の写真を撮ってもいいですか。",
+      "km": "តើខ្ញុំអាចថតរូបឧបករណ៍បានទេ?",
+      "kana": "タウ・クニョム・アーイ・トート・ループ・ウパコー・バーン・テー",
+      "cue": "写真を撮る前に、機器を撮影してよいか許可を求めてください。",
+      "note": "患者さんや個人情報が写らないようにし、施設の規則に従う。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0131"
+      ]
+    },
+    {
+      "id": "km-0131",
+      "mode": "listen",
+      "scene": "visit",
+      "introducedDay": 24,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "患者さんの写真は撮らないでください。",
+      "km": "សូមកុំថតរូបអ្នកជំងឺ",
+      "kana": "ソーム・コム・トート・ループ・ネアッ・チョムグー",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0052"
+      ]
+    },
+    {
+      "id": "km-0132",
+      "mode": "listen",
+      "scene": "visit",
+      "introducedDay": 24,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "機器に触らないでください。",
+      "km": "សូមកុំប៉ះឧបករណ៍",
+      "kana": "ソーム・コム・パッ・ウパコー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0045"
+      ]
+    },
+    {
+      "id": "km-0133",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 24,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "この機器は電気を使いますか。",
+      "km": "តើឧបករណ៍នេះប្រើអគ្គិសនីទេ?",
+      "kana": "タウ・ウパコー・ニッ・プラウ・アッキサニー・テー",
+      "cue": "機器の電源が気になります。電気を使うかどうか聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0045"
+      ]
+    },
+    {
+      "id": "km-0134",
+      "mode": "speak",
+      "scene": "visit",
+      "introducedDay": 25,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "少しお邪魔します。",
+      "km": "ខ្ញុំសូមរំខានបន្តិច",
+      "kana": "クニョム・ソーム・ロムカーン・ボンテッ",
+      "cue": "仕事中の人に声をかけます。少しお邪魔します、と切り出してください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0110"
+      ]
+    },
+    {
+      "id": "km-0135",
+      "mode": "listen",
+      "scene": "visit",
+      "introducedDay": 25,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "ようこそ。",
+      "km": "សូមស្វាគមន៍",
+      "kana": "ソーム・スヴァーコム",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0001",
+        "km-0111"
+      ]
+    },
+    {
+      "id": "km-0136",
+      "mode": "speak",
+      "scene": "visit",
+      "introducedDay": 25,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "検査室を見せてください。",
+      "km": "សូមឱ្យខ្ញុំមើលបន្ទប់ពិនិត្យ",
+      "kana": "ソーム・アオイ・クニョム・マウル・ボントプ・ピニット",
+      "cue": "検査室を見せてもらえるよう、頼んでください。",
+      "note": "患者さんがいるときは見学を控え、スタッフの案内に従う。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0088"
+      ]
+    },
+    {
+      "id": "km-0137",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 26,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "この機器は何と呼びますか。",
+      "km": "តើឧបករណ៍នេះហៅថាអ្វី?",
+      "kana": "タウ・ウパコー・ニッ・ハウ・ター・アヴァイ",
+      "cue": "機器の名前を聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0138"
+      ]
+    },
+    {
+      "id": "km-0138",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 26,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "これは眼圧計です。",
+      "km": "នេះជាឧបករណ៍វាស់សម្ពាធភ្នែក",
+      "kana": "ニッ・チア・ウパコー・ヴォアッ・サムピアト・プネーク",
+      "note": "直訳は「眼圧を測る機器」。現場では英語名や略称が使われることもある。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0143"
+      ]
+    },
+    {
+      "id": "km-0139",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 26,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "この機器をご存じですか。",
+      "km": "តើអ្នកស្គាល់ឧបករណ៍នេះទេ?",
+      "kana": "タウ・ネアッ・スコアル・ウパコー・ニッ・テー",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0047"
+      ]
+    },
+    {
+      "id": "km-0140",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 26,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "どこの国で作られましたか。",
+      "km": "តើវាផលិតនៅប្រទេសណា?",
+      "kana": "タウ・ヴィア・ポレット・ナウ・プロテッ・ナー",
+      "cue": "機器がどこの国で作られたか聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0141",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 26,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "どの機器を使っていますか。",
+      "km": "តើអ្នកប្រើឧបករណ៍មួយណា?",
+      "kana": "タウ・ネアッ・プラウ・ウパコー・ムオイ・ナー",
+      "cue": "機器がいくつか並んでいます。どれを使っているか聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0142"
+      ]
+    },
+    {
+      "id": "km-0142",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 26,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "私たちはこの機械を使います。",
+      "km": "យើងប្រើម៉ាស៊ីននេះ",
+      "kana": "ユーン・プラウ・マーシン・ニッ",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0005"
+      ]
+    },
+    {
+      "id": "km-0143",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 27,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "どのくらいの頻度で使いますか。",
+      "km": "តើប្រើញឹកញាប់ប៉ុនណា?",
+      "kana": "タウ・プラウ・ニュック・ニョアプ・ポンナー",
+      "cue": "機器を使う頻度を聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0145",
+        "km-0144"
+      ]
+    },
+    {
+      "id": "km-0144",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 27,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "毎朝使います。",
+      "km": "យើងប្រើរាល់ព្រឹក",
+      "kana": "ユーン・プラウ・ロアル・プルック",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0161",
+        "km-0190",
+        "km-0126"
+      ]
+    },
+    {
+      "id": "km-0145",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 27,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "1週間に2回です。",
+      "km": "មួយសប្ដាហ៍ពីរដង",
+      "kana": "ムオイ・サパダー・ピー・ドーン",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0027",
+        "km-0052"
+      ]
+    },
+    {
+      "id": "km-0146",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 27,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "めったに使いません。",
+      "km": "យើងកម្រប្រើវាណាស់",
+      "kana": "ユーン・コムロー・プラウ・ヴィア・ナッ",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0147",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 27,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "1日に何回使いますか。",
+      "km": "តើមួយថ្ងៃប្រើប៉ុន្មានដង?",
+      "kana": "タウ・ムオイ・トゥガイ・プラウ・ポンマーン・ドーン",
+      "cue": "1日に使う回数を聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0148",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 27,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "最後に使ったのはいつですか。",
+      "km": "តើអ្នកប្រើវាចុងក្រោយនៅពេលណា?",
+      "kana": "タウ・ネアッ・プラウ・ヴィア・チョン・クラオイ・ナウ・ペール・ナー",
+      "cue": "機器を最後に使ったのがいつか聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0149",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 28,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "機械は何台ありますか。",
+      "km": "តើមានម៉ាស៊ីនប៉ុន្មានគ្រឿង?",
+      "kana": "タウ・ミアン・マーシン・ポンマーン・クルアン",
+      "cue": "機械の台数を聞いてください。",
+      "note": "「គ្រឿង」は機械を数える語。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0150"
+      ]
+    },
+    {
+      "id": "km-0150",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 28,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "機械は3台あります。",
+      "km": "មានម៉ាស៊ីនបីគ្រឿង",
+      "kana": "ミアン・マーシン・バイ・クルアン",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0143",
+        "km-0209"
+      ]
+    },
+    {
+      "id": "km-0151",
+      "mode": "speak",
+      "scene": "hospital",
+      "introducedDay": 28,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "スタッフは何人いますか。",
+      "km": "តើមានបុគ្គលិកប៉ុន្មាននាក់?",
+      "kana": "タウ・ミアン・ボッコレク・ポンマーン・ネアッ",
+      "cue": "スタッフの人数を聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0152"
+      ]
+    },
+    {
+      "id": "km-0152",
+      "mode": "listen",
+      "scene": "hospital",
+      "introducedDay": 28,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "スタッフは10人います。",
+      "km": "មានបុគ្គលិកដប់នាក់",
+      "kana": "ミアン・ボッコレク・ドプ・ネアッ",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0050",
+        "km-0005"
+      ]
+    },
+    {
+      "id": "km-0153",
+      "mode": "speak",
+      "scene": "hospital",
+      "introducedDay": 28,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "眼科の先生は何人いますか。",
+      "km": "តើមានគ្រូពេទ្យភ្នែកប៉ុន្មាននាក់?",
+      "kana": "タウ・ミアン・クルー・ペート・プネーク・ポンマーン・ネアッ",
+      "cue": "眼科の先生が何人いるか、スタッフに聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0154",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 28,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "1台は壊れています。",
+      "km": "មានមួយគ្រឿងខូច",
+      "kana": "ミアン・ムオイ・クルアン・コーチ",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0151"
+      ]
+    },
+    {
+      "id": "km-0155",
+      "mode": "speak",
+      "scene": "visit",
+      "introducedDay": 29,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "お仕事を見学してもいいですか。",
+      "km": "តើខ្ញុំអាចមើលការងាររបស់អ្នកបានទេ?",
+      "kana": "タウ・クニョム・アーイ・マウル・カーンギア・ロボッ・ネアッ・バーン・テー",
+      "cue": "スタッフに、仕事を見学してよいか許可を求めてください。",
+      "note": "患者さんがいる場面の見学は、施設の許可と規則に従う。",
+      "scope": "general",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0156"
+      ]
+    },
+    {
+      "id": "km-0156",
+      "mode": "listen",
+      "scene": "visit",
+      "introducedDay": 29,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "いいですが、患者さんの邪魔をしないでください。",
+      "km": "បាន ប៉ុន្តែសូមកុំរំខានអ្នកជំងឺ",
+      "kana": "バーン・ポンタエ・ソーム・コム・ロムカーン・ネアッ・チョムグー",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0157",
+        "km-0158"
+      ]
+    },
+    {
+      "id": "km-0157",
+      "mode": "speak",
+      "scene": "visit",
+      "introducedDay": 29,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "私は後ろに立っています。",
+      "km": "ខ្ញុំនឹងឈរនៅខាងក្រោយ",
+      "kana": "クニョム・ヌン・チョー・ナウ・カーン・クラオイ",
+      "cue": "邪魔にならないよう、後ろに立っていると伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0158",
+      "mode": "speak",
+      "scene": "visit",
+      "introducedDay": 29,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "写真は撮りません。",
+      "km": "ខ្ញុំនឹងមិនថតរូបទេ",
+      "kana": "クニョム・ヌン・ムン・トート・ループ・テー",
+      "cue": "写真は撮らないと、約束してください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0160"
+      ]
+    },
+    {
+      "id": "km-0159",
+      "mode": "listen",
+      "scene": "visit",
+      "introducedDay": 29,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "先に責任者に聞いてください。",
+      "km": "សូមសួរប្រធានសិន",
+      "kana": "ソーム・スオ・プロティアン・セン",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0160",
+      "mode": "listen",
+      "scene": "visit",
+      "introducedDay": 29,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "マスクを着けてください。",
+      "km": "សូមពាក់ម៉ាស",
+      "kana": "ソーム・ペアッ・マッ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0045"
+      ]
+    },
+    {
+      "id": "km-0161",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 30,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "この機器に満足していますか。",
+      "km": "តើអ្នកពេញចិត្តនឹងឧបករណ៍នេះទេ?",
+      "kana": "タウ・ネアッ・ペニュ・チェット・ヌン・ウパコー・ニッ・テー",
+      "cue": "機器の使い心地を知りたいです。満足しているか聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0047"
+      ]
+    },
+    {
+      "id": "km-0162",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 30,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "どんな問題がありますか。",
+      "km": "តើមានបញ្ហាអ្វីខ្លះ?",
+      "kana": "タウ・ミアン・パニャハー・アヴァイ・クラッ",
+      "cue": "機器や業務で困っていることがないか、どんな問題があるか聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0163"
+      ]
+    },
+    {
+      "id": "km-0163",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 30,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "大きな問題は、値段がとても高いことです。",
+      "km": "បញ្ហាធំគឺថ្លៃណាស់",
+      "kana": "パニャハー・トム・クー・トゥライ・ナッ",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0100"
+      ]
+    },
+    {
+      "id": "km-0164",
+      "mode": "speak",
+      "scene": "schedule",
+      "introducedDay": 31,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "ここに5日間います。",
+      "km": "ខ្ញុំនៅទីនេះប្រាំថ្ងៃ",
+      "kana": "クニョム・ナウ・ティーニッ・プラム・トゥガイ",
+      "cue": "滞在日数を聞かれました。5日間だと答えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0165",
+      "mode": "listen",
+      "scene": "schedule",
+      "introducedDay": 31,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "明日、来られますか。",
+      "km": "តើអ្នកអាចមកថ្ងៃស្អែកបានទេ?",
+      "kana": "タウ・ネアッ・アーイ・モーク・トゥガイ・スアエク・バーン・テー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0166",
+      "mode": "speak",
+      "scene": "schedule",
+      "introducedDay": 31,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "ご都合のよい日はいつですか。",
+      "km": "តើថ្ងៃណាងាយស្រួលសម្រាប់អ្នក?",
+      "kana": "タウ・トゥガイ・ナー・ンギアイ・スルオル・ソムラプ・ネアッ",
+      "cue": "日程を決めます。相手の都合のよい日を聞いてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0167"
+      ]
+    },
+    {
+      "id": "km-0167",
+      "mode": "listen",
+      "scene": "schedule",
+      "introducedDay": 31,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "水曜日のほうがいいです。",
+      "km": "ថ្ងៃពុធល្អជាង",
+      "kana": "トゥガイ・プット・ロオー・チアン",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0005"
+      ]
+    },
+    {
+      "id": "km-0168",
+      "mode": "listen",
+      "scene": "schedule",
+      "introducedDay": 31,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "午前はとても忙しいです。",
+      "km": "ពេលព្រឹករវល់ណាស់",
+      "kana": "ペール・プルック・ロヴォル・ナッ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0169"
+      ]
+    },
+    {
+      "id": "km-0169",
+      "mode": "speak",
+      "scene": "schedule",
+      "introducedDay": 31,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "午後2時に来ます。",
+      "km": "ខ្ញុំនឹងមកម៉ោងពីររសៀល",
+      "kana": "クニョム・ヌン・モーク・マオン・ピー・ロシアル",
+      "cue": "午後2時に来ると伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0170",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 32,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "使い方を見せてください。",
+      "km": "សូមបង្ហាញខ្ញុំពីរបៀបប្រើ",
+      "kana": "ソーム・ボンハーニュ・クニョム・ピー・ロビエプ・プラウ",
+      "cue": "機器の使い方を見せてほしいと、スタッフに頼んでください。",
+      "note": "練習はスタッフの案内のもとで行い、患者さんの検査には関わらない。",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0171"
+      ]
+    },
+    {
+      "id": "km-0171",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 32,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "まず、手を洗います。",
+      "km": "ដំបូងត្រូវលាងដៃ",
+      "kana": "ドムボーン・トラウ・リアン・ダイ",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0172",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 32,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "次に、機械の電源を入れます。",
+      "km": "បន្ទាប់មកបើកម៉ាស៊ីន",
+      "kana": "ボントアプ・モーク・バウク・マーシン",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0174"
+      ]
+    },
+    {
+      "id": "km-0173",
+      "mode": "listen",
+      "scene": "device",
+      "introducedDay": 32,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "最後に、数字を書きます。",
+      "km": "ចុងក្រោយកត់លេខ",
+      "kana": "チョン・クラオイ・コット・レーク",
+      "scope": "staff-exchange",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0052"
+      ]
+    },
+    {
+      "id": "km-0174",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 32,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "次に何をしますか。",
+      "km": "តើបន្ទាប់មកធ្វើអ្វី?",
+      "kana": "タウ・ボントアプ・モーク・トゥヴー・アヴァイ",
+      "cue": "手順の説明を聞いています。次に何をするのか聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0173"
+      ]
+    },
+    {
+      "id": "km-0175",
+      "mode": "speak",
+      "scene": "device",
+      "introducedDay": 32,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "1回の測定に何分かかりますか。",
+      "km": "តើវាស់ម្ដងប្រើពេលប៉ុន្មាននាទី?",
+      "kana": "タウ・ヴォアッ・ムドーン・プラウ・ペール・ポンマーン・ニアティー",
+      "cue": "1回の測定にかかる時間を、スタッフに聞いてください。",
+      "scope": "staff-exchange",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0176",
+      "mode": "listen",
+      "scene": "number",
+      "introducedDay": 33,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "数字は17です。",
+      "km": "លេខគឺដប់ប្រាំពីរ",
+      "kana": "レーク・クー・ドプ・プラムピー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0181",
+        "km-0177"
+      ]
+    },
+    {
+      "id": "km-0177",
+      "mode": "speak",
+      "scene": "number",
+      "introducedDay": 33,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "17ですか。",
+      "km": "តើដប់ប្រាំពីរមែនទេ?",
+      "kana": "タウ・ドプ・プラムピー・メーン・テー",
+      "cue": "数字を聞きました。17で合っているか、聞き返してください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0045"
+      ]
+    },
+    {
+      "id": "km-0178",
+      "mode": "speak",
+      "scene": "number",
+      "introducedDay": 33,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "数字を書いてください。",
+      "km": "សូមសរសេរលេខឱ្យខ្ញុំ",
+      "kana": "ソーム・ソーセー・レーク・アオイ・クニョム",
+      "cue": "数字を聞き取れません。書いてもらってください。",
+      "note": "数値は聞き取りだけに頼らず、必ず書いて確認する。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0179",
+      "mode": "listen",
+      "scene": "number",
+      "introducedDay": 33,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "いいえ、21です。",
+      "km": "មិនមែនទេ ម្ភៃមួយ",
+      "kana": "ムン・メーン・テー・ムペイ・ムオイ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0180",
+      "mode": "speak",
+      "scene": "number",
+      "introducedDay": 33,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "この数字はどういう意味ですか。",
+      "km": "តើលេខនេះមានន័យថាអ្វី?",
+      "kana": "タウ・レーク・ニッ・ミアン・ネイ・ター・アヴァイ",
+      "cue": "画面の数字を指して、何を表す数字なのか聞いてください。",
+      "note": "機器の表示の読み方を尋ねる質問。結果の良し悪しの判断には使わない。",
+      "scope": "general",
+      "clinicQuestion": true,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0181",
+      "mode": "speak",
+      "scene": "number",
+      "introducedDay": 33,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "数字をもう一度読んでください。",
+      "km": "សូមអានលេខម្ដងទៀត",
+      "kana": "ソーム・アーン・レーク・ムドーン・ティエト",
+      "cue": "数字をもう一度読み上げてもらってください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0176"
+      ]
+    },
+    {
+      "id": "km-0182",
+      "mode": "speak",
+      "scene": "repair",
+      "introducedDay": 34,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "通訳の方にお願いします。",
+      "km": "សូមនិយាយជាមួយអ្នកបកប្រែ",
+      "kana": "ソーム・ニジアイ・チアムオイ・ネアッ・ボッ・プラエ",
+      "cue": "話が難しくなりました。通訳の方と話してもらってください。",
+      "note": "直訳は「通訳者と話してください」。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0186"
+      ]
+    },
+    {
+      "id": "km-0183",
+      "mode": "speak",
+      "scene": "repair",
+      "introducedDay": 34,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "通訳の方を少し待ってください。",
+      "km": "សូមរង់ចាំអ្នកបកប្រែបន្តិច",
+      "kana": "ソーム・ロンチャム・ネアッ・ボッ・プラエ・ボンテッ",
+      "cue": "通訳の方がまだ来ていません。相手に少し待ってもらってください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0184",
+      "mode": "speak",
+      "scene": "repair",
+      "introducedDay": 34,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "通訳してください。",
+      "km": "សូមជួយបកប្រែឱ្យខ្ញុំ",
+      "kana": "ソーム・チュオイ・ボッ・プラエ・アオイ・クニョム",
+      "cue": "通訳の方に、通訳を頼んでください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0185",
+      "mode": "listen",
+      "scene": "repair",
+      "introducedDay": 34,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "通訳が必要ですか。",
+      "km": "តើអ្នកត្រូវការអ្នកបកប្រែទេ?",
+      "kana": "タウ・ネアッ・トラウ・カー・ネアッ・ボッ・プラエ・テー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0045"
+      ]
+    },
+    {
+      "id": "km-0186",
+      "mode": "listen",
+      "scene": "repair",
+      "introducedDay": 34,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "通訳は今、向かっています。",
+      "km": "អ្នកបកប្រែកំពុងមក",
+      "kana": "ネアッ・ボッ・プラエ・コンプン・モーク",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0005"
+      ]
+    },
+    {
+      "id": "km-0187",
+      "mode": "speak",
+      "scene": "confirm",
+      "introducedDay": 34,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "この点はとても重要です。",
+      "km": "ចំណុចនេះសំខាន់ណាស់",
+      "kana": "チョムノッ・ニッ・ソムカン・ナッ",
+      "cue": "正確に伝えたい点があります。とても重要だと、念を押してください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0188",
+      "mode": "speak",
+      "scene": "visit",
+      "introducedDay": 35,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "始めてもいいですか。",
+      "km": "តើយើងចាប់ផ្ដើមបានទេ?",
+      "kana": "タウ・ユーン・チャプ・プダウム・バーン・テー",
+      "cue": "準備ができました。話し合いを始めてよいか聞いてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0189"
+      ]
+    },
+    {
+      "id": "km-0189",
+      "mode": "listen",
+      "scene": "visit",
+      "introducedDay": 35,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "はい、どうぞ。",
+      "km": "បាន សូមអញ្ជើញ",
+      "kana": "バーン・ソーム・オンチューニュ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0149",
+        "km-0129"
+      ]
+    },
+    {
+      "id": "km-0190",
+      "mode": "speak",
+      "scene": "visit",
+      "introducedDay": 35,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "質問は以上です。",
+      "km": "ខ្ញុំសួររួចហើយ",
+      "kana": "クニョム・スオ・ルオッ・ハウイ",
+      "cue": "聞きたいことを聞き終わりました。質問は以上だと伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0191",
+      "mode": "speak",
+      "scene": "univ",
+      "introducedDay": 36,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "もう一つ質問があります。",
+      "km": "ខ្ញុំមានសំណួរមួយទៀត",
+      "kana": "クニョム・ミアン・ソムヌオ・ムオイ・ティエト",
+      "cue": "話の終わりに、もう一つ質問があると切り出してください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0192",
+      "mode": "speak",
+      "scene": "confirm",
+      "introducedDay": 36,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "別のことを聞かせてください。",
+      "km": "ខ្ញុំសុំសួររឿងផ្សេង",
+      "kana": "クニョム・ソム・スオ・ルアン・プセーン",
+      "cue": "話題を変えます。別のことを聞かせてほしいと言ってください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0189"
+      ]
+    },
+    {
+      "id": "km-0193",
+      "mode": "listen",
+      "scene": "greet",
+      "introducedDay": 36,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "カンボジアは好きですか。",
+      "km": "តើអ្នកចូលចិត្តកម្ពុជាទេ?",
+      "kana": "タウ・ネアッ・チョール・チェット・カンプチア・テー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0194"
+      ]
+    },
+    {
+      "id": "km-0194",
+      "mode": "speak",
+      "scene": "greet",
+      "introducedDay": 36,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "カンボジアがとても好きです。",
+      "km": "ខ្ញុំចូលចិត្តកម្ពុជាណាស់",
+      "kana": "クニョム・チョール・チェット・カンプチア・ナッ",
+      "cue": "カンボジアが好きか聞かれました。とても好きだと答えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0195"
+      ]
+    },
+    {
+      "id": "km-0195",
+      "mode": "listen",
+      "scene": "greet",
+      "introducedDay": 36,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "カンボジアに来たことはありますか。",
+      "km": "តើអ្នកធ្លាប់មកកម្ពុជាទេ?",
+      "kana": "タウ・ネアッ・トロアプ・モーク・カンプチア・テー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0047"
+      ]
+    },
+    {
+      "id": "km-0196",
+      "mode": "speak",
+      "scene": "greet",
+      "introducedDay": 36,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "今回が初めてです。",
+      "km": "នេះជាលើកទីមួយ",
+      "kana": "ニッ・チア・ルーク・ティー・ムオイ",
+      "cue": "前にも来たことがあるか聞かれました。今回が初めてだと答えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0197",
+      "mode": "speak",
+      "scene": "schedule",
+      "introducedDay": 37,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "すみません、遅れます。",
+      "km": "សុំទោស ខ្ញុំនឹងមកយឺត",
+      "kana": "ソム・トーッ・クニョム・ヌン・モーク・ユート",
+      "cue": "約束に遅れそうです。謝って、遅れると伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0201"
+      ]
+    },
+    {
+      "id": "km-0198",
+      "mode": "speak",
+      "scene": "schedule",
+      "introducedDay": 37,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "時間を変更できますか。",
+      "km": "តើប្ដូរម៉ោងបានទេ?",
+      "kana": "タウ・プドー・マオン・バーン・テー",
+      "cue": "約束の時間を変えられるか聞いてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0199"
+      ]
+    },
+    {
+      "id": "km-0199",
+      "mode": "listen",
+      "scene": "schedule",
+      "introducedDay": 37,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "今日はできません。",
+      "km": "ថ្ងៃនេះមិនបានទេ",
+      "kana": "トゥガイ・ニッ・ムン・バーン・テー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0200",
+      "mode": "listen",
+      "scene": "schedule",
+      "introducedDay": 37,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "別の日に来てください。",
+      "km": "សូមមកថ្ងៃក្រោយ",
+      "kana": "ソーム・モーク・トゥガイ・クラオイ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0166"
+      ]
+    },
+    {
+      "id": "km-0201",
+      "mode": "speak",
+      "scene": "confirm",
+      "introducedDay": 37,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "大丈夫です。",
+      "km": "មិនអីទេ",
+      "kana": "ムン・アイ・テー",
+      "cue": "相手が謝っています。気にしないでください、と返してください。",
+      "note": "謝罪への返事や、「問題ありません」の意味で使う。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0198"
+      ]
+    },
+    {
+      "id": "km-0202",
+      "mode": "listen",
+      "scene": "schedule",
+      "introducedDay": 37,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "会議は延期されました。",
+      "km": "ការប្រជុំត្រូវបានលើកពេល",
+      "kana": "カー・プロチュム・トラウ・バーン・ルーク・ペール",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0203",
+      "mode": "speak",
+      "scene": "repair",
+      "introducedDay": 38,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "すみません、分かりません。",
+      "km": "សុំទោស ខ្ញុំមិនយល់ទេ",
+      "kana": "ソム・トーッ・クニョム・ムン・ユル・テー",
+      "cue": "話の意味が分かりません。謝って、分からないと伝えてください。",
+      "note": "分かったふりをしないための大切な表現。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0206"
+      ]
+    },
+    {
+      "id": "km-0204",
+      "mode": "speak",
+      "scene": "repair",
+      "introducedDay": 38,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "知りません。",
+      "km": "ខ្ញុំមិនដឹងទេ",
+      "kana": "クニョム・ムン・ダン・テー",
+      "cue": "自分が知らないことを聞かれました。知らないと答えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0205",
+      "mode": "speak",
+      "scene": "repair",
+      "introducedDay": 38,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "この言葉はどういう意味ですか。",
+      "km": "តើពាក្យនេះមានន័យថាអ្វី?",
+      "kana": "タウ・ピアク・ニッ・ミアン・ネイ・ター・アヴァイ",
+      "cue": "知らない言葉が出てきました。意味を聞いてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0206"
+      ]
+    },
+    {
+      "id": "km-0206",
+      "mode": "listen",
+      "scene": "repair",
+      "introducedDay": 38,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "もう一度説明します。",
+      "km": "ខ្ញុំនឹងពន្យល់ម្ដងទៀត",
+      "kana": "クニョム・ヌン・ポンニュル・ムドーン・ティエト",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0205"
+      ]
+    },
+    {
+      "id": "km-0207",
+      "mode": "listen",
+      "scene": "repair",
+      "introducedDay": 38,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "もう分かりましたか。",
+      "km": "តើឥឡូវអ្នកយល់ហើយឬនៅ?",
+      "kana": "タウ・アイラウ・ネアッ・ユル・ハウイ・ルー・ナウ",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0052"
+      ]
+    },
+    {
+      "id": "km-0208",
+      "mode": "speak",
+      "scene": "repair",
+      "introducedDay": 38,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "通訳の方に聞きます。",
+      "km": "ខ្ញុំនឹងសួរអ្នកបកប្រែ",
+      "kana": "クニョム・ヌン・スオ・ネアッ・ボッ・プラエ",
+      "cue": "分からないので、通訳の方に聞くと伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0209",
+      "mode": "speak",
+      "scene": "thanks",
+      "introducedDay": 39,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "今日は本当にありがとうございました。",
+      "km": "អរគុណច្រើនសម្រាប់ថ្ងៃនេះ",
+      "kana": "オークン・チュラウン・ソムラプ・トゥガイ・ニッ",
+      "cue": "訪問の終わりに、今日のお礼を丁寧に言ってください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0211",
+        "km-0213"
+      ]
+    },
+    {
+      "id": "km-0210",
+      "mode": "speak",
+      "scene": "thanks",
+      "introducedDay": 39,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "また会いましょう。",
+      "km": "ជួបគ្នាម្ដងទៀត",
+      "kana": "チュオプ・クニア・ムドーン・ティエト",
+      "cue": "別れ際に、また会いましょうと言ってください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    },
+    {
+      "id": "km-0211",
+      "mode": "listen",
+      "scene": "schedule",
+      "introducedDay": 39,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "次はいつ来ますか。",
+      "km": "តើអ្នកនឹងមកម្ដងទៀតនៅពេលណា?",
+      "kana": "タウ・ネアッ・ヌン・モーク・ムドーン・ティエト・ナウ・ペール・ナー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0212"
+      ]
+    },
+    {
+      "id": "km-0212",
+      "mode": "speak",
+      "scene": "schedule",
+      "introducedDay": 39,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "メールを送ります。",
+      "km": "ខ្ញុំនឹងផ្ញើអ៊ីមែល",
+      "kana": "クニョム・ヌン・プニャウ・イーメール",
+      "cue": "日程はあとで連絡します。メールを送ると伝えてください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0213"
+      ]
+    },
+    {
+      "id": "km-0213",
+      "mode": "listen",
+      "scene": "thanks",
+      "introducedDay": 39,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "お気をつけてお帰りください。",
+      "km": "សូមធ្វើដំណើរដោយសុវត្ថិភាព",
+      "kana": "ソーム・トゥヴー・ドムナウ・ダオイ・ソヴァッテピアプ",
+      "note": "直訳は「安全に旅をしてください」。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0210",
+        "km-0214"
+      ]
+    },
+    {
+      "id": "km-0214",
+      "mode": "speak",
+      "scene": "thanks",
+      "introducedDay": 39,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "さようなら。",
+      "km": "ជម្រាបលា",
+      "kana": "チョムリアプ・リア",
+      "cue": "目上の人に、丁寧に別れの挨拶をしてください。",
+      "note": "「ជម្រាបសួរ」と対になる、丁寧な別れの挨拶。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0001"
+      ]
+    },
+    {
+      "id": "km-0215",
+      "mode": "speak",
+      "scene": "repair",
+      "introducedDay": 40,
+      "importance": 3,
+      "speaker": "any",
+      "ja": "簡単な言葉でお願いします。",
+      "km": "សូមប្រើពាក្យងាយៗ",
+      "kana": "ソーム・プラウ・ピアク・ンギアイ・ンギアイ",
+      "kmSpeech": "សូមប្រើពាក្យងាយ ងាយ",
+      "cue": "話が難しいです。簡単な言葉を使ってもらってください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0089"
+      ]
+    },
+    {
+      "id": "km-0216",
+      "mode": "listen",
+      "scene": "univ",
+      "introducedDay": 40,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "ほかに聞きたいことはありますか。",
+      "km": "តើអ្នកមានអ្វីចង់សួរទៀតទេ?",
+      "kana": "タウ・ネアッ・ミアン・アヴァイ・チョング・スオ・ティエト・テー",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": [
+        "km-0217"
+      ]
+    },
+    {
+      "id": "km-0217",
+      "mode": "speak",
+      "scene": "confirm",
+      "introducedDay": 40,
+      "importance": 2,
+      "speaker": "any",
+      "ja": "以上です。ありがとうございます。",
+      "km": "អស់ហើយ អរគុណ",
+      "kana": "オッ・ハウイ・オークン",
+      "cue": "ほかに質問はないか聞かれました。以上だと答えて、お礼を言ってください。",
+      "scope": "general",
+      "clinicQuestion": false,
+      "basis": {
+        "type": "ai-draft",
+        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+      },
+      "languageStatus": "unverified",
+      "audioStatus": "unverified",
+      "related": []
+    }
+  ]
+}

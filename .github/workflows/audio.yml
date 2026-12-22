@@ -1,0 +1,96 @@
+name: 音声生成
+# 既定ブランチ以外では、教材や音声設定を変えて push すると自動で動く。
+# 既定ブランチでは手動で実行し、結果は audio-update ブランチに置く。
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: この日までの音声を作る（1〜45）
+        default: '45'
+      lang:
+        description: 対象の言語
+        type: choice
+        options: [all, km, ja]
+        default: all
+      retry_failed:
+        description: 前回失敗した分だけをやり直す
+        type: boolean
+        default: false
+  push:
+    branches-ignore: [main, master, audio-update]
+    paths:
+      - content/expressions.json
+      - content/substitutions.json
+      - content/days.json
+      - content/prompts.json
+      - audio/sources.json
+      - scripts/audio/generate.py
+      - .github/workflows/audio.yml
+permissions:
+  contents: write
+concurrency:
+  group: audio-${{ github.ref }}
+env:
+  KHMER45_MODELS: ${{ github.workspace }}/.models
+  HF_HOME: ${{ github.workspace }}/.models/hf
+  GEN_LANG: ${{ inputs.lang || 'all' }}
+  GEN_DAYS: ${{ inputs.days || '45' }}
+  GEN_RETRY: ${{ inputs.retry_failed && '--retry-failed' || '' }}
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-python@v7
+        with: { python-version: '3.13', cache: pip, cache-dependency-path: scripts/audio/requirements-*.txt }
+      # キャッシュが空のときは、固定した版のモデルを配布元から取り直す
+      - uses: actions/cache@v6
+        with:
+          path: .models
+          key: models-${{ hashFiles('audio/sources.json', 'scripts/audio/check.py') }}
+      - run: npm ci
+      - run: npm run check:content && npm run audio:requests
+      - name: 音声ツールの準備
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r scripts/audio/requirements-ja.txt -r scripts/audio/requirements-check.txt
+          pip install -q torch==$(grep -oP '(?<=^torch==).*' scripts/audio/requirements-km.txt) --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r scripts/audio/requirements-km.txt
+      - name: Day 1 の生成と検査
+        id: day1
+        run: |
+          python scripts/audio/generate.py --days 1
+          python scripts/audio/check.py
+          npm run -s check:audio -- --days 1
+      - name: Day 1 を保存
+        if: steps.day1.outcome == 'success'
+        run: |
+          bash scripts/audio/commit.sh "音声: Day 1 を生成"
+      - name: 残りの生成（失敗した項目は failed.json に残す）
+        id: rest
+        if: always() && steps.day1.outcome != 'skipped'
+        continue-on-error: true
+        run: python scripts/audio/generate.py --days "$GEN_DAYS" --lang "$GEN_LANG" $GEN_RETRY --prune
+      - name: 聞き取り直しによる点検
+        if: always() && steps.rest.outcome != 'skipped'
+        run: python scripts/audio/check.py --asr
+      - name: 結果を保存
+        if: always() && steps.rest.outcome != 'skipped'
+        run: |
+          bash scripts/audio/commit.sh "音声: 教材の変更分を生成"
+          { npm run -s check:audio || true; echo; echo '失敗した項目:'; cat audio/failed.json; } | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: audio
+          path: |
+            audio/clips
+            content/audio-manifest.json
+            audio/failed.json
+          retention-days: 14
+      - name: 失敗があれば、このワークフローを失敗として示す
+        if: steps.rest.outcome == 'failure'
+        run: exit 1

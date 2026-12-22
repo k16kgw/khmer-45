@@ -1,0 +1,65 @@
+name: 公開（GitHub Pages）
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: 通常版は45日分の音声が必要。先行版は、両言語の音声がそろった日までを公開
+        type: choice
+        options: [通常版, 先行版]
+        default: 通常版
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck && npm run lint && npm test && npm run check:content
+      - name: 公開する範囲を決める
+        id: range
+        env:
+          EDITION: ${{ inputs.edition || '通常版' }}
+        run: |
+          if [ "$EDITION" = 先行版 ]; then
+            days=$(npm run -s check:audio -- --contiguous)
+            if [ "$days" -lt 1 ]; then echo '::error::Day 1 の両言語の音声がそろっていません。「音声生成」を先に実行してください。'; exit 1; fi
+          else days=45; fi
+          npm run -s check:audio -- --days "$days" || { echo '::error::必須の音声が不足しています。公開中のサイトは変更しません。先に「音声生成」を実行するか、手動で「先行版」を選んでください。'; exit 1; }
+          echo "days=$days" >> "$GITHUB_OUTPUT"
+          echo "公開する範囲: Day 1〜$days" >> "$GITHUB_STEP_SUMMARY"
+      - name: 音声ファイルの検査
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q "$(grep '^numpy' scripts/audio/requirements-check.txt)" --break-system-packages
+          python3 scripts/audio/check.py
+      - run: npm run build
+        env:
+          PREVIEW_DAYS: ${{ steps.range.outputs.days }}
+      - run: CHROME_PATH=$(which google-chrome) npm run test:e2e
+        env:
+          PREVIEW_DAYS: ${{ steps.range.outputs.days }}
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: dist }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

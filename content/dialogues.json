@@ -1,0 +1,1851 @@
+{
+  "contentVersion": 1,
+  "dialogues": [
+    {
+      "id": "dlg-01",
+      "day": 1,
+      "partnerRole": "現地の先生",
+      "scene": "カンボジアの大学で、初めて会った先生と挨拶をします。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0002"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0003"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0004"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-02",
+      "day": 2,
+      "partnerRole": "現地の先生",
+      "scene": "研究室で、男性の先生に名前を伝えます。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0010"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0006"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0007"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0009"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0008"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0004"
+        }
+      ]
+    },
+    {
+      "id": "dlg-03",
+      "day": 3,
+      "partnerRole": "現地の先生",
+      "scene": "先生から、仕事と専門について聞かれます。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0012"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0013"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0015"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0014"
+        }
+      ]
+    },
+    {
+      "id": "dlg-04",
+      "day": 4,
+      "partnerRole": "病院のスタッフ",
+      "scene": "病院のスタッフから、研究について聞かれます。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0018"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0019"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0020"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0021"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0023"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0022"
+        }
+      ]
+    },
+    {
+      "id": "dlg-05",
+      "day": 5,
+      "partnerRole": "会議の参加者",
+      "scene": "会議の始めに、自己紹介を頼まれます。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0025"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0024"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0007"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0003"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0013"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0019"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0026"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0004"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-06",
+      "day": 6,
+      "partnerRole": "現地の先生",
+      "scene": "相手の話が速くて、聞き取れません。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0031"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0032"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0018"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0028"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0018"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0019"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0021"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-07",
+      "day": 7,
+      "partnerRole": "食堂の店員",
+      "scene": "食堂の入口で、人数を聞かれます。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0035"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0036"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0002"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0003"
+        }
+      ]
+    },
+    {
+      "id": "dlg-08",
+      "day": 8,
+      "partnerRole": "現地の同僚",
+      "scene": "明日の待ち合わせを決めます。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0043"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0044"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0039"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0040"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0041"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-09",
+      "day": 9,
+      "partnerRole": "現地の同僚",
+      "scene": "集合時刻を聞いて、正しく理解できたか確かめます。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0042"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0050"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0042"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0052"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0048"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0045",
+          "altFemale": "km-0046"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0049"
+        }
+      ]
+    },
+    {
+      "id": "dlg-10",
+      "day": 10,
+      "partnerRole": "現地の先生",
+      "scene": "廊下で、顔見知りの先生に会います。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0010"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0053"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0054"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0031"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0032"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0055"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0004"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-11",
+      "day": 11,
+      "partnerRole": "運転手",
+      "scene": "車に乗って、病院へ向かいます。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0056"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0057"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0060"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0052"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0061"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0059"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-12",
+      "day": 12,
+      "partnerRole": "道で会った人",
+      "scene": "道で、病院の場所を尋ねます。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0062"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0063"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0065"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0027"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0063"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0065"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0066"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0060"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-13",
+      "day": 13,
+      "partnerRole": "食堂の店員",
+      "scene": "食堂で、昼食を注文します。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0069"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0070"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0071"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0068"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0072"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0073"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-14",
+      "day": 14,
+      "partnerRole": "食堂の店員",
+      "scene": "食事のあと、会計をします。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0077"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0074"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0075"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0027"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0075"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0078"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0079"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0047"
+        }
+      ]
+    },
+    {
+      "id": "dlg-15",
+      "day": 15,
+      "partnerRole": "現地の同僚",
+      "scene": "約束の場所に着いて、相手に連絡します。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0080"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0081"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0082"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0045",
+          "altFemale": "km-0046"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0053"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0054"
+        }
+      ]
+    },
+    {
+      "id": "dlg-16",
+      "day": 16,
+      "partnerRole": "現地の先生",
+      "scene": "現地の大学の実験室を訪ねます。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0087"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0088"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0085"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0083"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0084"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0086"
+        }
+      ]
+    },
+    {
+      "id": "dlg-17",
+      "day": 17,
+      "partnerRole": "病院の責任者",
+      "scene": "調査の目的を説明します。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0089"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0090"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0092"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0091"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0094"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-18",
+      "day": 18,
+      "partnerRole": "眼科のスタッフ",
+      "scene": "眼科のスタッフに、普段の測定について聞きます。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0095"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0096"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0098"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0099"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0100"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0097"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0052"
+        }
+      ]
+    },
+    {
+      "id": "dlg-19",
+      "day": 19,
+      "partnerRole": "眼科のスタッフ",
+      "scene": "机の上の装置を見ながら話します。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0103"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0104"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0101"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0102"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0106"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-20",
+      "day": 20,
+      "partnerRole": "会議の参加者",
+      "scene": "小さな会議で、研究を紹介します。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0024"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0013"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0020"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0107"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0108"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0089"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0109"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0090"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0021"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-21",
+      "day": 21,
+      "partnerRole": "受付の人",
+      "scene": "病院の受付に着きました。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0110"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0111"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0112"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0113"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0045",
+          "altFemale": "km-0046"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0115"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0114"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-22",
+      "day": 22,
+      "partnerRole": "案内係",
+      "scene": "病院の中で、眼科を探します。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0116"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0117"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0119"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0120"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0118"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0052"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-23",
+      "day": 23,
+      "partnerRole": "眼科の医師",
+      "scene": "眼科で、医師とスタッフに会います。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0122"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0123"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0007"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0125"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0124"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0127"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0126"
+        }
+      ]
+    },
+    {
+      "id": "dlg-24",
+      "day": 24,
+      "partnerRole": "眼科のスタッフ",
+      "scene": "眼の検査室を案内してもらいます。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0128"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0130"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0131"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0052"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0132"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0045",
+          "altFemale": "km-0046"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0133"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0045"
+        }
+      ]
+    },
+    {
+      "id": "dlg-25",
+      "day": 25,
+      "partnerRole": "病院のスタッフ",
+      "scene": "約束の時間に、病院を訪問します。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0135"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0134"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0110"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0111"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0082"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0136"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0088"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-26",
+      "day": 26,
+      "partnerRole": "眼科のスタッフ",
+      "scene": "棚に並んだ機器を見ています。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0137"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0138"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0139"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0047"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0141"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0142"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-27",
+      "day": 27,
+      "partnerRole": "眼科のスタッフ",
+      "scene": "機器をどのくらい使うのか、尋ねます。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0137"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0138"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0143"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0145"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0027"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0145"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0052"
+        }
+      ]
+    },
+    {
+      "id": "dlg-28",
+      "day": 28,
+      "partnerRole": "眼科のスタッフ",
+      "scene": "設備と体制について尋ねます。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0149"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0150"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0154"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0151"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0152"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0050"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0152"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-29",
+      "day": 29,
+      "partnerRole": "眼科のスタッフ",
+      "scene": "仕事の様子を見学させてもらいます。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0155"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0156"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0157"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0158"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0160"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0045",
+          "altFemale": "km-0046"
+        }
+      ]
+    },
+    {
+      "id": "dlg-30",
+      "day": 30,
+      "partnerRole": "眼科のスタッフ",
+      "scene": "スタッフに、機器の使い心地を聞きます。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0137"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0138"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0143"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0144"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0161"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0047"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0162"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0163"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0100"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-31",
+      "day": 31,
+      "partnerRole": "病院の責任者",
+      "scene": "次の訪問の日程を相談します。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0093"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0164"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0166"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0167"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0168"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0169"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-32",
+      "day": 32,
+      "partnerRole": "眼科のスタッフ",
+      "scene": "スタッフから、機器の使い方を教わります。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0170"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0171"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0172"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0174"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0173"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0052"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-33",
+      "day": 33,
+      "partnerRole": "眼科のスタッフ",
+      "scene": "スタッフが読み上げた数字を、確認します。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0176"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0181"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0176"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0177"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0045"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0178"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-34",
+      "day": 34,
+      "partnerRole": "病院のスタッフ",
+      "scene": "話が複雑になってきたので、通訳を頼みます。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0185"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0045",
+          "altFemale": "km-0046"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0186"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0108"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0183"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0182"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-35",
+      "day": 35,
+      "partnerRole": "眼科の医師",
+      "scene": "眼科を訪問し、質問をして、お礼を言います。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0122"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0135"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0111"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0115"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0188"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0189"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0149"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0150"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0143"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0144"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0190"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0126"
+        }
+      ]
+    },
+    {
+      "id": "dlg-36",
+      "day": 36,
+      "partnerRole": "病院のスタッフ",
+      "scene": "休憩中に、雑談から質問へ話題を移します。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0193"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0194"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0195"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0047"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0196"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0192"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0189"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0129"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0142"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-37",
+      "day": 37,
+      "partnerRole": "病院の責任者",
+      "scene": "約束に遅れそうなので、連絡します。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0197"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0201"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0198"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0199"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0200"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0166"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0167"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-38",
+      "day": 38,
+      "partnerRole": "病院のスタッフ",
+      "scene": "相手の質問の意味が分かりません。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0089"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0203"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0206"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0205"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0206"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0207"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0052"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-39",
+      "day": 39,
+      "partnerRole": "病院の責任者",
+      "scene": "訪問が終わり、別れの挨拶をします。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0209"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0211"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0212"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0213"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0210"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0214"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0214"
+        }
+      ]
+    },
+    {
+      "id": "dlg-40",
+      "day": 40,
+      "partnerRole": "病院のスタッフ",
+      "scene": "初めて会うスタッフと、自由に話します。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0053"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0054"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0018"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0019"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0108"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0215"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0089"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0090"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0216"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0217"
+        }
+      ]
+    },
+    {
+      "id": "dlg-41",
+      "day": 41,
+      "partnerRole": "現地の先生",
+      "scene": "別の大学で、もう一度自己紹介をします。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0006"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0007"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0002"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0003"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0012"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0013"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0018"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0019"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0021"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-42",
+      "day": 42,
+      "partnerRole": "運転手",
+      "scene": "ホテルから病院まで、車で移動します。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0056"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0058"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0060"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0074"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0075"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0052"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0061"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0059"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-43",
+      "day": 43,
+      "partnerRole": "眼科のスタッフ",
+      "scene": "眼科を訪問して、見学と質問をします。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0135"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0110"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0111"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0115"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0155"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0156"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0158"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0137"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0138"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0143"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0144"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0126"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0213"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0214"
+        }
+      ]
+    },
+    {
+      "id": "dlg-44",
+      "day": 44,
+      "partnerRole": "病院のスタッフ",
+      "scene": "相手の言葉が難しく、聞き返しながら話します。",
+      "lines": [
+        {
+          "role": "partner",
+          "expr": "km-0018"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0029"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0018"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0028"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0018"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0203"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0182"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0186"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0005"
+        }
+      ]
+    },
+    {
+      "id": "dlg-45",
+      "day": 45,
+      "partnerRole": "病院の責任者",
+      "scene": "現地調査の初日を、始めから終わりまで演じます。",
+      "lines": [
+        {
+          "role": "learner",
+          "expr": "km-0001"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0053"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0054"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0093"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0164"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0024"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0007"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0013"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0020"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0107"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0108"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0089"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0090"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0149"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0150"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0209"
+        },
+        {
+          "role": "partner",
+          "expr": "km-0213"
+        },
+        {
+          "role": "learner",
+          "expr": "km-0214"
+        }
+      ]
+    }
+  ]
+}

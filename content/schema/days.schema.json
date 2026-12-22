@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "contentVersion": {
+      "type": "integer",
+      "minimum": -9007199254740991,
+      "maximum": 9007199254740991
+    },
+    "days": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "day": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 45
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "goal": {
+            "type": "string",
+            "minLength": 1
+          },
+          "goalSpeech": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scene": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sceneSpeech": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mission": {
+            "type": "string",
+            "minLength": 1
+          },
+          "missionSpeech": {
+            "type": "string",
+            "minLength": 1
+          },
+          "importance": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "newExpressions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^km-\\d{4}$"
+            }
+          },
+          "drill": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^km-\\d{4}$"
+            }
+          },
+          "dialogue": {
+            "type": "string"
+          },
+          "substitutions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "conversationPractice": {
+            "type": "object",
+            "properties": {
+              "partnerQuestions": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^km-\\d{4}$"
+                }
+              },
+              "learnerTasks": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "required": [
+              "partnerQuestions",
+              "learnerTasks"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "day",
+          "title",
+          "goal",
+          "scene",
+          "mission",
+          "importance",
+          "newExpressions",
+          "drill",
+          "dialogue",
+          "substitutions"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "contentVersion",
+    "days"
+  ],
+  "additionalProperties": false
+}
