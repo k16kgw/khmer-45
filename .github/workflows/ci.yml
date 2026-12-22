@@ -1,0 +1,40 @@
+name: 検査
+on:
+  pull_request:
+  push:
+    branches: [main, master]
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run check:content
+      - name: 音声の一覧が教材と一致しているか
+        run: npm run audio:requests && git diff --exit-code audio/requests.json
+      - name: 音声ファイルの検査
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q "$(grep '^numpy' scripts/audio/requirements-check.txt)" --break-system-packages
+          python3 scripts/audio/check.py
+      - name: 45日分の音声の充足（不足は知らせるだけ。配備時に止める）
+        run: npm run -s check:audio | tee -a "$GITHUB_STEP_SUMMARY"
+        continue-on-error: true
+      - name: 本番ビルド
+        run: npm run build
+      - name: 画面の試験
+        run: CHROME_PATH=$(which google-chrome) npm run test:e2e
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with: { name: e2e-trace, path: test-results, retention-days: 7 }

@@ -1,0 +1,39 @@
+{
+  "pipelineVersion": 3,
+  "ja": {
+    "engine": "kokoro",
+    "name": "Kokoro-82M v1.0（音声 jf_alpha）",
+    "version": "v1.0 / onnx model-files-v1.0",
+    "voice": "jf_alpha",
+    "speed": {
+      "normal": 0.95
+    },
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "download": {
+      "kokoro-v1.0.onnx": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx",
+      "voices-v1.0.bin": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin"
+    },
+    "sha256": {
+      "kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+      "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    },
+    "license": "Apache-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+    "attribution": "日本語音声: Kokoro-82M (hexgrad), Apache License 2.0 による合成音声"
+  },
+  "km": {
+    "engine": "mms",
+    "name": "MMS-TTS Khmer（facebook/mms-tts-khm）",
+    "version": "d10bc04c97208d31fa61cf46074c02f12f887534",
+    "voice": "default",
+    "seed": 45,
+    "speed": {
+      "normal": 0.9,
+      "slow": 0.65
+    },
+    "url": "https://huggingface.co/facebook/mms-tts-khm",
+    "license": "CC-BY-NC-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "クメール語音声: Massively Multilingual Speech (MMS) TTS, Khmer — Meta AI, CC BY-NC 4.0 のモデルによる合成音声（非営利利用に限る）。前後の無音の除去と音量調整を行った。"
+  }
+}

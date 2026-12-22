@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "contentVersion": {
+      "type": "integer",
+      "minimum": -9007199254740991,
+      "maximum": 9007199254740991
+    },
+    "dialogues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^dlg-\\d{2}$"
+          },
+          "day": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 45
+          },
+          "partnerRole": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scene": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lines": {
+            "minItems": 3,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "role": {
+                  "type": "string",
+                  "enum": [
+                    "partner",
+                    "learner"
+                  ]
+                },
+                "expr": {
+                  "type": "string",
+                  "pattern": "^km-\\d{4}$"
+                },
+                "altFemale": {
+                  "type": "string",
+                  "pattern": "^km-\\d{4}$"
+                }
+              },
+              "required": [
+                "role",
+                "expr"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "day",
+          "partnerRole",
+          "scene",
+          "lines"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "contentVersion",
+    "dialogues"
+  ],
+  "additionalProperties": false
+}

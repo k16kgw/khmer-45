@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "contentVersion": {
+      "type": "integer",
+      "minimum": -9007199254740991,
+      "maximum": 9007199254740991
+    },
+    "expressions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^km-\\d{4}$"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "speak",
+              "listen"
+            ]
+          },
+          "scene": {
+            "type": "string",
+            "enum": [
+              "greet",
+              "intro",
+              "repair",
+              "confirm",
+              "number",
+              "time",
+              "schedule",
+              "move",
+              "food",
+              "money",
+              "univ",
+              "visit",
+              "hospital",
+              "device",
+              "thanks"
+            ]
+          },
+          "introducedDay": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 45
+          },
+          "importance": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "speaker": {
+            "type": "string",
+            "enum": [
+              "any",
+              "male",
+              "female"
+            ]
+          },
+          "ja": {
+            "type": "string",
+            "minLength": 1
+          },
+          "jaSpeech": {
+            "type": "string",
+            "minLength": 1
+          },
+          "km": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kmSpeech": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kana": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cue": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cueSpeech": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "general",
+              "staff-exchange"
+            ]
+          },
+          "clinicQuestion": {
+            "type": "boolean"
+          },
+          "basis": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "ai-draft",
+                  "pattern-checked",
+                  "native-speaker"
+                ]
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "required": [
+              "type",
+              "note"
+            ],
+            "additionalProperties": false
+          },
+          "languageStatus": {
+            "type": "string",
+            "enum": [
+              "unverified",
+              "native-verified"
+            ]
+          },
+          "audioStatus": {
+            "type": "string",
+            "enum": [
+              "unverified",
+              "native-verified"
+            ]
+          },
+          "related": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^km-\\d{4}$"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "mode",
+          "scene",
+          "introducedDay",
+          "importance",
+          "speaker",
+          "ja",
+          "km",
+          "kana",
+          "scope",
+          "clinicQuestion",
+          "basis",
+          "languageStatus",
+          "audioStatus",
+          "related"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "contentVersion",
+    "expressions"
+  ],
+  "additionalProperties": false
+}

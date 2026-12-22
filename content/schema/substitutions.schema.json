@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "contentVersion": {
+      "type": "integer",
+      "minimum": -9007199254740991,
+      "maximum": 9007199254740991
+    },
+    "substitutions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^sub-\\d{2}$"
+          },
+          "day": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 45
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "frame": {
+            "type": "string",
+            "minLength": 1
+          },
+          "explanation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "items": {
+            "minItems": 2,
+            "type": "array",
+            "items": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "expr": {
+                      "type": "string",
+                      "pattern": "^km-\\d{4}$"
+                    }
+                  },
+                  "required": [
+                    "expr"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^sub-\\d{2}-v\\d+$"
+                    },
+                    "ja": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "jaSpeech": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "km": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "kmSpeech": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "kana": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "languageStatus": {
+                      "type": "string",
+                      "enum": [
+                        "unverified",
+                        "native-verified"
+                      ]
+                    },
+                    "audioStatus": {
+                      "type": "string",
+                      "enum": [
+                        "unverified",
+                        "native-verified"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "ja",
+                    "km",
+                    "kana",
+                    "languageStatus",
+                    "audioStatus"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            }
+          }
+        },
+        "required": [
+          "id",
+          "day",
+          "label",
+          "frame",
+          "explanation",
+          "items"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "contentVersion",
+    "substitutions"
+  ],
+  "additionalProperties": false
+}
