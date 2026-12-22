@@ -103,16 +103,20 @@ test('端末にクメール語の声がないことを示し、代用しない',
   await page.addInitScript(() => { Object.defineProperty(window.speechSynthesis, 'getVoices', { value: () => [{ lang: 'ja-JP', name: 'x' }] }); });
   await page.goto('./#/settings'); await expect(page.getByText('端末の読み上げ音声: 日本語 あり、クメール語 なし')).toBeVisible();
   await page.getByLabel('音声が足りないときだけ、端末の読み上げを使う').check();
-  const missing = requests.find((r) => r.key.startsWith('km/') && !keys.has(r.key));
-  test.skip(!missing, '欠けている音声がない'); await page.getByRole('button', { name: 'クメール語を試す' }).click(); await expect(page.getByRole('alert').first()).toContainText('この音声はまだありません');
+  // 音声のない表現では、再生ボタンの代わりに欠落を示す
+  const missing = requests.find((r) => /^km\/km-\d+\/normal$/.test(r.key) && !keys.has(r.key));
+  if (missing) { await page.goto(`./#/phrases/${missing.key.split('/')[1]}`); await expect(page.locator('.list > li').first()).toContainText('音声なし（文字練習のみ）'); }
+  if (!keys.has('km/km-0001/normal')) { await page.goto('./#/settings'); await page.getByRole('button', { name: 'クメール語を試す' }).click(); await expect(page.getByRole('alert').first()).toContainText('この音声はまだありません'); }
 });
 
 test('保存後は、オフラインで再読込・再生・シークができる', async ({ page, context }) => {
   const total = new Set(entries.map((e) => (e as unknown as { file: string }).file)).size; test.skip(total === 0, '音声が未生成');
   await spy(page); await page.goto('./#/settings'); await page.evaluate(() => navigator.serviceWorker.ready); await page.reload();
   const other = await page.evaluate(async () => { await (await caches.open('other-app')).put('/x', new Response('1')); return true; }); expect(other).toBe(true);
-  const save = page.getByRole('button', { name: /すべての音声を保存/ }); await expect(save).toBeVisible({ timeout: 30_000 }); await save.click();
-  await expect(page.getByText(`（${total}／${total}件）`)).toBeVisible({ timeout: 90_000 });
+  const save = page.getByRole('button', { name: /すべての音声を保存/ }); const all = page.getByText(`（${total}／${total}件）`);
+  // 収録日数の少ない先行版では、自動保存だけですべてそろうことがある
+  await expect(save.or(all).first()).toBeVisible({ timeout: 30_000 }); if (await save.isVisible()) await save.click();
+  await expect(all).toBeVisible({ timeout: 90_000 });
   await context.setOffline(true); await page.reload(); await expect(page.getByRole('heading', { name: '設定' })).toBeVisible();
   await page.getByRole('button', { name: '日本語を試す' }).click(); await expect.poll(async () => (await log(page)).some((l) => l.type === 'ended'), { timeout: 20_000 }).toBe(true);
   const seek = await page.evaluate(async () => {
