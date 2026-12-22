@@ -22,12 +22,10 @@ main:focus { outline: none; }
 .grow { flex: 1 1 0; min-width: 0; }
 
 button, .btn { font: inherit; color: var(--teal); background: var(--card); border: 1.5px solid #9db8b6; border-radius: var(--r); min-height: 48px; padding: .5rem 1rem; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: .5rem; line-height: 1.35; text-align: center; }
-button:hover, .btn:hover { background: var(--teal-soft); }
 button:active { transform: translateY(1px); }
 button:disabled { color: #7d8a8b; border-color: var(--line); background: #f1f0eb; cursor: default; transform: none; }
 :focus-visible { outline: 3px solid var(--amber-line); outline-offset: 2px; }
 .primary { background: var(--teal); color: #fff; border-color: var(--teal); font-weight: 600; }
-.primary:hover { background: #0b4246; }
 .quiet { border-color: transparent; background: transparent; padding-inline: .6rem; }
 .danger { color: var(--red); border-color: #d9a49f; }
 .wide { width: 100%; }
@@ -45,7 +43,6 @@ button:disabled { color: #7d8a8b; border-color: var(--line); background: #f1f0eb
 .hero .go { width: 100%; min-height: 84px; font-size: 1.2rem; font-weight: 700; background: #fff; color: var(--teal); border: 0; margin-top: 1rem; border-radius: 18px; gap: .8rem; }
 .hero .go .icon { width: 2rem; height: 2rem; }
 .hero .alt { width: 100%; background: transparent; color: #fff; border-color: #6d9b9a; margin-top: .6rem; }
-.hero .alt:hover { background: #0b4246; }
 .modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
 .modes button { flex-direction: column; align-items: flex-start; text-align: left; min-height: 72px; gap: .1rem; }
 .modes b { font-size: 1.02rem; }
@@ -53,7 +50,7 @@ button:disabled { color: #7d8a8b; border-color: var(--line); background: #f1f0eb
 
 .note { border-left: 4px solid var(--amber-line); background: var(--amber-bg); padding: .7rem .9rem; border-radius: 0 10px 10px 0; font-size: .93rem; }
 .note.err { border-color: var(--red); background: var(--red-bg); }
-.note button { margin-top: .4rem; }
+.note br + button { margin-top: .4rem; }
 .tag { display: inline-block; font-size: .76rem; padding: .05rem .5rem; border-radius: 99px; background: #eceae2; color: #4c5a5c; white-space: nowrap; }
 .tag.un { background: var(--amber-bg); color: #7a4700; }
 .tag.ok { background: var(--teal-soft); color: var(--teal); }
@@ -140,5 +137,7 @@ table.cal { width: 100%; border-collapse: collapse; table-layout: fixed; text-al
 .show { min-height: 100dvh; display: flex; flex-direction: column; justify-content: center; text-align: center; gap: 1.6rem; }
 .show [lang="km"] { font-size: clamp(2.2rem, 10vw, 4.4rem); line-height: 1.9; margin: 0; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-@media (min-width: 720px) { main { padding-top: 32px; } .modes { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 720px) { main { padding-top: 32px; } }
+/* 指で触れた後に選択済みのように見えないよう、マウスのときだけ色を変える */
+@media (hover: hover) { button:not([aria-pressed="true"], .primary, .main, .alt, :disabled):hover, .btn:not(.primary):hover { background: var(--teal-soft); } .primary:hover, .controls .main:hover, .hero .alt:hover { background: #0b4246; } }
 @media (prefers-reduced-motion: no-preference) { .bar i { transition: width .3s; } }
