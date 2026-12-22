@@ -1,5 +1,5 @@
 import { useEffect, useState, useSyncExternalStore } from 'react';
-import { basePhrase, content, dayByNumber, dialogueById } from '../lib/content';
+import { basePhrase, content, dayByNumber, dialogueById, doubtful } from '../lib/content';
 import type { Player, PlayerState } from '../lib/player';
 import { RATING_LABEL, type Item, type Phase, type RatingValue, type Session } from '../lib/types';
 import { Icon, Km, PlayButtons } from './parts';
@@ -117,13 +117,14 @@ function Problem({ player, st }: { player: Player; st: PlayerState }) {
 /** 答えの文字・発音・意味は、押した順に1つずつ出す。 */
 function Reveal({ item, kana, auto }: { item: Item; kana: boolean; auto: boolean }) {
   const [open, setOpen] = useState<{ km?: boolean; kana?: boolean; ja?: boolean }>({});
-  const { data } = useStore();
+  const { data, recordings } = useStore();
   const p = item.subject ? (basePhrase(item.subject) ?? data.customs.find((c) => c.id === item.subject)) : undefined;
   if (!p) return null;
   const sayJa = item.hint !== p.ja;
   return (
     <div className="reveal stack">
       {(open.km || auto) && <Km>{p.km}</Km>}
+      {open.km && doubtful(p.id) && !recordings.has(p.id) && <p><span className="tag un">合成音の発音が不確か</span></p>}
       {(open.kana || auto) && p.kana && <p>{p.kana}</p>}
       {open.ja && sayJa && <p>{p.ja}</p>}
       <div className="row">

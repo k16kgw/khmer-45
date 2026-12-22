@@ -26,14 +26,13 @@
     "name": "MMS-TTS Khmer（facebook/mms-tts-khm）",
     "version": "d10bc04c97208d31fa61cf46074c02f12f887534",
     "voice": "default",
-    "seed": 45,
     "speed": {
       "normal": 0.9,
-      "slow": 0.65
+      "slow": 0.7
     },
     "url": "https://huggingface.co/facebook/mms-tts-khm",
     "license": "CC-BY-NC-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
-    "attribution": "クメール語音声: Massively Multilingual Speech (MMS) TTS, Khmer — Meta AI, CC BY-NC 4.0 のモデルによる合成音声（非営利利用に限る）。前後の無音の除去と音量調整を行った。"
+    "attribution": "クメール語音声: Massively Multilingual Speech (MMS) TTS, Khmer — Meta AI, CC BY-NC 4.0 のモデルによる合成音声（非営利利用に限る）。該当部分の切り出し、無音の除去、音量調整を行った。"
   }
 }

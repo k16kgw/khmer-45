@@ -124,6 +124,9 @@
           "asrCer": {
             "type": "number"
           },
+          "asrScore": {
+            "type": "number"
+          },
           "humanCheck": {
             "type": "string",
             "enum": [

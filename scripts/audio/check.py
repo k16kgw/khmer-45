@@ -4,32 +4,53 @@
 必須: ファイルの有無、デコード、長さ、無音、教材の文との一致。
 --asr: 音声認識で聞き取り直し、文字の誤り率（CER）を台帳に記録する。低い一致は「要確認」の目印で、不合格にはしない。
 """
-import argparse, json, re, subprocess, sys, tarfile, unicodedata
+import argparse, json, re, subprocess, sys, tarfile
 from pathlib import Path
 
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
+from km_asr import cer  # noqa: E402
 from generate import ClipError, MANIFEST, MODELS, OUT, REQ, fetch, min_seconds, normalize_ja, normalize_km, probe  # noqa: E402
 
 REL = 'https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/'
-ASR = {'ja': 'sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17', 'km': 'sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12'}
+ASR_JA = 'sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17'
+ASR_KM = 'sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12'
 
 
-def recognizer(lang):
-    import sherpa_onnx
-    d = MODELS / ASR[lang]
+def asr_dir(name):
+    d = MODELS / name
     if not d.exists():
-        t = MODELS / f'{ASR[lang]}.tar.bz2'
+        t = MODELS / f'{name}.tar.bz2'
         fetch(REL + t.name, t)
         with tarfile.open(t) as f:
             f.extractall(MODELS, filter='data')
         t.unlink()
-    m = str(next(d.glob('model*.onnx')) if lang == 'km' else d / 'model.int8.onnx')
-    R = sherpa_onnx.OfflineRecognizer
+    return d
+
+
+def listener(lang, entries):
+    """(波形, 文) → (聞き取り結果, 文字誤り率, 一致度) を返す関数を作る。"""
     if lang == 'ja':
-        return R.from_sense_voice(model=m, tokens=str(d / 'tokens.txt'), language='ja', use_itn=False, num_threads=2)
-    return R.from_omnilingual_asr_ctc(model=m, tokens=str(d / 'tokens.txt'), num_threads=2)
+        import sherpa_onnx
+        d = asr_dir(ASR_JA)
+        R = sherpa_onnx.OfflineRecognizer.from_sense_voice(model=str(d / 'model.int8.onnx'), tokens=str(d / 'tokens.txt'), language='ja', use_itn=False, num_threads=2)
+
+        def ja(w, text):
+            s = R.create_stream()
+            s.accept_waveform(16000, np.concatenate([np.zeros(4800, np.float32), w, np.zeros(4800, np.float32)]))
+            R.decode_stream(s)
+            return s.result.text, cer(reading(text), reading(s.result.text)), None
+        return ja
+    from km_asr import KhmerAsr, sound
+    asr = KhmerAsr(asr_dir(ASR_KM))
+    ref = next(e for e in entries if e['key'] == 'km/km-0002/normal')
+    asr.set_reference(pcm(OUT / ref['file']), ref['text'])
+
+    def km(w, text):
+        score, heard = asr.score(w, text)
+        return heard, cer(sound(text), sound(heard)), round(score, 3)
+    return km
 
 
 def pcm(path):
@@ -37,21 +58,10 @@ def pcm(path):
     return np.frombuffer(r.stdout, np.float32)
 
 
-def cer(a, b):
-    prev = list(range(len(b) + 1))
-    for i, x in enumerate(a, 1):
-        cur = [i]
-        for j, y in enumerate(b, 1):
-            cur.append(min(prev[j] + 1, cur[-1] + 1, prev[j - 1] + (x != y)))
-        prev = cur
-    return prev[-1] / max(1, len(a))
-
-
-def canon(t, lang):
-    if lang == 'ja':  # 同じ読みの別表記を誤りに数えないよう、読みで比べる
-        import pyopenjtalk
-        return re.sub(r'[^ァ-ヶー]', '', pyopenjtalk.g2p(t, kana=True))
-    return re.sub(r'[^\u1780-\u17dd]', '', unicodedata.normalize('NFC', t))
+def reading(t):
+    """同じ読みの別表記を誤りに数えないよう、日本語は読みで比べる。"""
+    import pyopenjtalk
+    return re.sub(r'[^ァ-ヶー]', '', pyopenjtalk.g2p(t, kana=True))
 
 
 def main():
@@ -77,18 +87,17 @@ def main():
             if text.get(e['key']) != e['text']: raise ClipError('教材の文が変わった古い音源')
             e['machineCheck'] = 'passed'
             if a.asr and (a.redo or 'asrCer' not in e):
-                if e['lang'] not in rec: rec[e['lang']] = recognizer(e['lang'])
-                r = rec[e['lang']]
-                s = r.create_stream(); s.accept_waveform(16000, np.concatenate([np.zeros(4800, np.float32), pcm(p), np.zeros(4800, np.float32)])); r.decode_stream(s)
-                e['asrText'] = s.result.text
-                e['asrCer'] = round(cer(canon(norm, e['lang']), canon(s.result.text, e['lang'])), 3)
+                if e['lang'] not in rec: rec[e['lang']] = listener(e['lang'], m['entries'])
+                e['asrText'], c, score = rec[e['lang']](pcm(p), norm)
+                e['asrCer'] = round(c, 3)
+                if score is not None: e['asrScore'] = score
         except ClipError as x:
             e['machineCheck'] = 'failed'; bad.append(f"{e['key']}: {x}")
         if a.asr and i % 100 == 99: print(f'{i + 1}/{len(es)}', flush=True)
     MANIFEST.write_text(json.dumps(m, ensure_ascii=False, indent=1) + '\n')
     for l in ('ja', 'km'):
         c = [e['asrCer'] for e in es if e['lang'] == l and 'asrCer' in e]
-        if c: print(f'{l}: 認識し直した文字誤り率 平均 {np.mean(c):.3f} 中央値 {np.median(c):.3f} 要確認(>0.3) {sum(x > .3 for x in c)}/{len(c)}')
+        if c: print(f'{l}: 認識し直した文字誤り率 平均 {np.mean(c):.3f} 中央値 {np.median(c):.3f} 0.3超 {sum(x > .3 for x in c)}/{len(c)}')
     if bad:
         print('\n'.join('NG ' + b for b in bad)); sys.exit(1)
     print(f'音源の機械検査: 合格 {len(es)} 件')

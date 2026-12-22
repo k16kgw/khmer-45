@@ -31,8 +31,8 @@ describe('教材', () => {
     for (const e of content.expressions) if (e.basis.type !== 'native-speaker') expect(e.languageStatus).toBe('unverified');
   });
   it('対訳CSVに全表現が入り、引用符が壊れない', () => {
-    const csv = reviewCsv(content);
+    const csv = reviewCsv(content, (id) => id === 'km-0001');
     expect(csv.split('\r\n').length).toBe(1 + content.expressions.length + content.substitutions.flatMap((s) => s.items).filter((v) => 'id' in v).length + 1);
-    expect(csv).toContain('"km-0001"');
+    expect(csv.split('優先して確認').length).toBe(2);
   });
 });

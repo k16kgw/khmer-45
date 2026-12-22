@@ -1,3 +1,4 @@
 numpy==2.5.3
 pyopenjtalk-plus==0.4.1.post11
+onnxruntime==1.29.0
 sherpa-onnx==2.0.4

@@ -16,6 +16,7 @@ REQ, SRC, FAILED = ROOT / 'audio/requests.json', ROOT / 'audio/sources.json', RO
 OUT = ROOT / 'audio/clips'
 MANIFEST = ROOT / 'content/audio-manifest.json'
 MODELS = Path(os.environ.get('KHMER45_MODELS', ROOT / '.models'))
+RECIPES = ROOT / 'audio/km-recipes.json'
 KHMER = re.compile(r'[\u1780-\u17ff]')
 
 
@@ -89,8 +90,11 @@ class Mms:
         if getattr(self.tok, 'is_uroman', False):
             raise SystemExit('このモデルはローマ字化の前処理が必要です。想定外なので停止します。')
         self.vocab = set(self.tok.get_vocab()) - {'<unk>'}
+        self.recipes, self.asr, self.logd = load_recipes(), None, None
+        # 文字ごとの長さをモデル内部から受け取り、前置きの終わりを正確に求める
+        self.model.duration_predictor.register_forward_hook(lambda _m, _i, o: setattr(self, 'logd', o))
 
-    def __call__(self, text, speed):
+    def synth(self, text, seed, ns, nd, rate):
         dropped = sorted({c for c in text if c not in self.vocab})
         if dropped:
             raise ClipError('モデルが扱えず捨てられる文字: ' + ' '.join(f'{c}(U+{ord(c):04X})' for c in dropped))
@@ -102,12 +106,34 @@ class Mms:
         got = self.tok(text)['input_ids']
         if got != ids:
             raise ClipError(f'トークナイザの結果が文と一致しません（期待 {len(ids)}、実際 {len(got)}）')
-        ids = {'input_ids': self.torch.tensor([ids]), 'attention_mask': self.torch.ones(1, len(ids), dtype=self.torch.long)}
-        self.model.speaking_rate = self.cfg['speed'][speed]
-        self.torch.manual_seed(self.cfg['seed'])
+        self.model.noise_scale, self.model.noise_scale_duration, self.model.speaking_rate = ns, nd, rate
+        self.torch.manual_seed(seed)
         with self.torch.no_grad():
-            w = self.model(**ids).waveform[0].cpu().numpy()
-        return w, self.model.config.sampling_rate
+            return self.model(input_ids=self.torch.tensor([ids])).waveform[0].cpu().numpy()
+
+    def sample_at(self, n, rate):
+        """直前の合成で、n文字目が始まるサンプル位置。"""
+        d = self.torch.ceil(self.torch.exp(self.logd[0, 0]) / rate)
+        return int(d[: 2 * n].sum()) * int(np.prod(self.model.config.upsample_rates))
+
+    def __call__(self, text, speed):
+        """audio/km-recipes.json の条件で読ませる。条件がなければ候補を作って選ぶ。"""
+        rate, key = self.cfg['speed'][speed], f'{speed}|{text}'
+        if key not in self.recipes:
+            from check import ASR_KM, asr_dir
+            from km_asr import KhmerAsr
+            from km_select import search
+            if self.asr is None: self.asr = KhmerAsr(asr_dir(ASR_KM))
+            first = self.recipes.get(f'normal|{text}') if speed == 'slow' else None
+            r, score, heard = search(self.synth, self.sample_at, self.asr, text, rate, polish, first, 9 if speed == 'normal' else 6)
+            self.recipes[key] = {**r, 'score': round(score, 3), 'heard': heard}
+            RECIPES.write_text(json.dumps(self.recipes, ensure_ascii=False, indent=1) + '\n')
+        r = self.recipes[key]
+        return self.synth(r['pre'] + r['say'], r['seed'], r['ns'], r['nd'], rate)[r['cut']:], self.model.config.sampling_rate
+
+
+def load_recipes():
+    return json.loads(RECIPES.read_text()) if RECIPES.exists() else {}
 
 
 ENGINES = {'kokoro': Kokoro, 'mms': Mms}
@@ -177,8 +203,10 @@ def probe(path):
     return len(w) / 16000, float(np.sqrt(np.mean(w ** 2)))
 
 
-def input_hash(text, lang, speed, cfg, pv):
+def input_hash(text, lang, speed, cfg, pv, recipe=None):
     key = [pv, lang, text, cfg['engine'], cfg['version'], cfg['voice'], cfg.get('seed'), cfg['speed'][speed], speed]
+    if lang == 'km':
+        key.append([recipe[k] for k in ('say', 'pre', 'seed', 'ns', 'nd', 'cut')] if recipe else None)
     return hashlib.sha256(json.dumps(key, ensure_ascii=False).encode()).hexdigest()[:16]
 
 
@@ -190,6 +218,9 @@ def load_manifest(cfg):
 def save_manifest(entries, cfg, order):
     src = {l: {k: cfg[l][k] for k in ('name', 'version', 'license', 'licenseUrl', 'attribution', 'url')} for l in ('ja', 'km')}
     es = sorted((e for e in entries.values() if e['key'] in order), key=lambda e: order[e['key']])
+    if MANIFEST.exists():
+        old = json.loads(MANIFEST.read_text())
+        if old['entries'] == es and old['sources'] == src: return  # 変更がなければ日時も書き換えない
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)
     tmp = MANIFEST.with_suffix('.tmp')
     tmp.write_text(json.dumps({'manifestVersion': 1, 'generatedAt': datetime.now(timezone.utc).isoformat(timespec='seconds'),
@@ -214,6 +245,7 @@ def main():
     failed = json.loads(FAILED.read_text()) if FAILED.exists() else {}
     failed = {k: v for k, v in failed.items() if k in order}
 
+    recipes = load_recipes()
     todo = []
     for r in sorted(reqs, key=lambda r: (r['day'], order[r['key']])):
         if a.lang != 'all' and r['lang'] != a.lang or r['day'] > a.days: continue
@@ -227,7 +259,7 @@ def main():
             norm = (normalize_km if r['lang'] == 'km' else normalize_ja)(r['text'])
         except ClipError as e:
             failed[r['key']] = str(e); continue
-        h = input_hash(norm, r['lang'], r['speed'], c, cfg['pipelineVersion'])
+        h = input_hash(norm, r['lang'], r['speed'], c, cfg['pipelineVersion'], recipes.get(f"{r['speed']}|{norm}"))
         if old and old['inputHash'] == h and (OUT / old['file']).exists() and not a.force:
             failed.pop(r['key'], None); continue
         todo.append((r, norm, h))
@@ -245,14 +277,14 @@ def main():
             w = polish(w, sr)
             if len(w) / sr < min_seconds(norm, lang):
                 raise ClipError(f'文の長さに対して音声が短すぎます（{len(w)/sr:.2f}秒）')
+            if lang == 'km': h = input_hash(norm, lang, r['speed'], c, cfg['pipelineVersion'], engines[lang].recipes[f"{r['speed']}|{norm}"])
             f = f'{lang}/{h}.mp3'
             dur, level = encode(w, sr, OUT / f)
             if level < 0.005: raise ClipError('ほぼ無音です')
             old = entries.get(r['key'], {})
             entries[r['key']] = {'key': r['key'], 'lang': lang, 'speed': r['speed'], 'text': r['text'], 'day': r['day'], 'file': f,
                                  'bytes': (OUT / f).stat().st_size, 'duration': round(dur, 3), 'kind': 'synthetic', 'source': lang,
-                                 'inputHash': h, 'machineCheck': 'passed',
-                                 'humanCheck': 'unverified'}
+                                 'inputHash': h, 'machineCheck': 'passed', 'humanCheck': 'unverified'}
             failed.pop(r['key'], None); done += 1
         except Exception as e:  # 1件の失敗で全体を止めない
             failed[r['key']] = f'{type(e).__name__}: {e}'

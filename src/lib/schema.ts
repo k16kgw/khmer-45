@@ -94,6 +94,8 @@ export const ManifestEntrySchema = z.strictObject({
   kind: z.enum(['synthetic', 'recorded']), source: text, inputHash: text,
   machineCheck: z.enum(['passed', 'failed']),
   asrText: z.string().optional(), asrCer: z.number().optional(),
+  /** クメール語のみ。1文字あたりの対数確率。0に近いほど、教材の文どおりに聞き取れた。 */
+  asrScore: z.number().optional(),
   humanCheck: z.enum(['unverified', 'native-verified']),
 });
 export const ManifestSchema = z.strictObject({
@@ -101,5 +103,9 @@ export const ManifestSchema = z.strictObject({
   sources: z.record(z.string(), z.strictObject({ name: text, version: text, license: text, licenseUrl: z.string(), attribution: text, url: z.string() })),
   entries: z.array(ManifestEntrySchema),
 });
+/** 聞き取り直しで音の形が大きく違ったクメール語音声。母語話者に優先して確認してもらう。 */
+export const DOUBTFUL_CER = 0.4;
+export const isDoubtful = (e: { lang: string; kind: string; humanCheck: string; asrCer?: number | undefined }) =>
+  e.lang === 'km' && e.kind === 'synthetic' && e.humanCheck !== 'native-verified' && (e.asrCer ?? 0) > DOUBTFUL_CER;
 export type Manifest = z.infer<typeof ManifestSchema>;
 export type ManifestEntry = z.infer<typeof ManifestEntrySchema>;
