@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { BackupError, makeArchive, makeBackup, mergeData, parseBackup, type ParsedBackup } from '../lib/backup';
 import { baseUrl } from '../lib/base';
 import { clipRequests } from '../lib/clips';
-import { audioIndex, audioSources, availableDays, content } from '../lib/content';
+import { audioIndex, audioSources, availableDays, content, doubtful } from '../lib/content';
 import { reviewCsv } from '../lib/csv';
 import { addDays, isLocalDate, localDate } from '../lib/dates';
 import { TABLE_NAMES } from '../lib/db';
@@ -44,7 +44,7 @@ export function Settings() {
       <Backup />
       <h2>教材の確認用データ</h2>
       <p>クメール語を話す人に見直してもらうための対訳表です。修正案と発音の問題を書き込む欄があります。</p>
-      <button type="button" onClick={() => download('khmer45-review.csv', reviewCsv(content), 'text/csv;charset=utf-8')}>対訳CSVを書き出す</button>
+      <button type="button" onClick={() => download('khmer45-review.csv', reviewCsv(content, doubtful), 'text/csv;charset=utf-8')}>対訳CSVを書き出す</button>
       <h2>音源とライセンス</h2>
       <ul className="list">
         {audioSources.map((a) => <li key={a.lang}><b>{a.name}</b><br /><span className="sub">{a.attribution}<br /><a href={a.licenseUrl} target="_blank" rel="noreferrer">{a.license}</a>　<a href={a.url} target="_blank" rel="noreferrer">配布元</a></span></li>)}

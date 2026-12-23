@@ -21,5 +21,7 @@ export const variantById = new Map<string, SubVariant>(
 );
 export { audioIndex, availableDays, audioSources };
 
+export const doubtful = (id: string) => (['normal', 'slow'] as const).some((s) => audioIndex[`km/${id}/${s}`]?.[4] === 1);
+
 export interface Phrase { id: string; ja: string; km: string; kana: string }
 export function basePhrase(id: string): Phrase | undefined { return exprById.get(id) ?? variantById.get(id); }

@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { join, relative } from 'node:path';
 import react from '@vitejs/plugin-react';
 import { defineConfig, type Plugin } from 'vite';
-import type { Manifest } from './src/lib/schema';
+import { isDoubtful, type Manifest } from './src/lib/schema';
 
 const root = import.meta.dirname;
 const CLIPS = join(root, 'audio/clips');
@@ -25,7 +25,7 @@ function audioPlugin(): Plugin {
     load(id) {
       if (id !== '\0' + V) return;
       const m = manifest();
-      const index = Object.fromEntries(included().map((e) => [e.key, [e.file, e.bytes, e.duration, e.day]]));
+      const index = Object.fromEntries(included().map((e) => [e.key, [e.file, e.bytes, e.duration, e.day, isDoubtful(e) ? 1 : 0]]));
       const sources = Object.entries(m.sources).map(([lang, s]) => ({ lang, ...s }));
       return `export const audioIndex=${JSON.stringify(index)};export const availableDays=${DAYS};export const audioSources=${JSON.stringify(sources)};`;
     },

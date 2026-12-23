@@ -24,7 +24,7 @@ on:
       - content/days.json
       - content/prompts.json
       - audio/sources.json
-      - scripts/audio/generate.py
+      - scripts/audio/*.py
       - .github/workflows/audio.yml
 permissions:
   contents: write

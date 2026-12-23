@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { kmKey } from '../lib/clips';
-import { exprById, variantById } from '../lib/content';
+import { doubtful, exprById, variantById } from '../lib/content';
 import { store, useStore } from './store';
 
 const PATHS = {
@@ -23,10 +23,11 @@ export const Km = ({ children }: { children: ReactNode }) => <p lang="km">{child
 
 /** 通常・低速の再生。音源がなければ、そのことを文字で示す。 */
 export function PlayButtons({ id }: { id: string }) {
-  const { single } = useStore();
+  const { single, recordings } = useStore();
   if (!store.hasAudio(id)) return <span className="tag un">音声なし（文字練習のみ）</span>;
   return (
     <span className="row">
+      {doubtful(id) && !recordings.has(id) && <span className="tag un">合成音の発音が不確か</span>}
       {(['normal', 'slow'] as const).map((sp) => {
         const key = kmKey(id, sp), on = single === key;
         return <button key={sp} type="button" onClick={() => (on ? store.stopOnce() : void store.playOnce(key))}><Icon name={on ? 'pause' : 'sound'} />{on ? '停止' : sp === 'normal' ? '通常' : '低速'}</button>;

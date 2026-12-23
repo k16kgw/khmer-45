@@ -5,7 +5,7 @@ branch="${GITHUB_REF_NAME:?}"
 default="$(git remote show origin | sed -n 's/.*HEAD branch: //p')"
 git config user.name 'github-actions[bot]'
 git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-git add audio/clips audio/failed.json audio/requests.json content/audio-manifest.json
+git add audio/clips audio/failed.json audio/requests.json audio/km-recipes.json content/audio-manifest.json
 if git diff --cached --quiet; then echo '変更なし'; exit 0; fi
 git commit -q -m "$1"
 if [ "$branch" = "$default" ]; then
