@@ -17,7 +17,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -43,7 +43,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -67,7 +67,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "pattern-checked",
-        "note": "東京外国語大学言語モジュールの自己紹介「ខ្ញុំឈ្មោះ…」「ខ្ញុំមកពី…」の型と照合",
+        "note": "東京外国語大学言語モジュールの自己紹介「ខ្ញុំឈ្មោះ…」「ខ្ញុំមកពី…」の型と照合。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。",
         "url": "https://www.coelang.tufs.ac.jp/mt/km/dmod/class/ja_04.html"
       },
       "languageStatus": "unverified",
@@ -91,7 +91,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -115,7 +115,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -137,7 +137,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -161,7 +161,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "pattern-checked",
-        "note": "東京外国語大学言語モジュールの自己紹介「ខ្ញុំឈ្មោះ…」「ខ្ញុំមកពី…」の型と照合",
+        "note": "東京外国語大学言語モジュールの自己紹介「ខ្ញុំឈ្មោះ…」「ខ្ញុំមកពី…」の型と照合。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。",
         "url": "https://www.coelang.tufs.ac.jp/mt/km/dmod/class/ja_04.html"
       },
       "languageStatus": "unverified",
@@ -187,7 +187,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -209,7 +209,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -234,7 +234,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "pattern-checked",
-        "note": "東京外国語大学言語モジュールの挨拶「ជំរាបសួរ លោកគ្រូ」の用例と照合（綴りは現在の標準形 ជម្រាបសួរ を採用）",
+        "note": "東京外国語大学言語モジュールの挨拶「ជំរាបសួរ លោកគ្រូ」の用例と照合（綴りは現在の標準形 ជម្រាបសួរ を採用）。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。",
         "url": "https://www.coelang.tufs.ac.jp/mt/km/dmod/class/ja_01.html"
       },
       "languageStatus": "unverified",
@@ -261,7 +261,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -283,7 +283,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -306,7 +306,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -330,7 +330,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -350,7 +350,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -374,7 +374,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -394,7 +394,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -414,7 +414,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -442,7 +442,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -467,7 +467,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -489,7 +489,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -513,7 +513,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -533,7 +533,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -556,7 +556,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -576,7 +576,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -600,7 +600,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -624,7 +624,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -651,7 +651,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -674,7 +674,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -696,7 +696,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -716,7 +716,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -739,7 +739,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -762,7 +762,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -784,7 +784,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -804,7 +804,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -828,7 +828,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -850,7 +850,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -871,7 +871,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -891,7 +891,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -914,7 +914,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -935,7 +935,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -955,7 +955,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -978,7 +978,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1001,7 +1001,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1026,7 +1026,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1054,7 +1054,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1078,7 +1078,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1101,7 +1101,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1124,7 +1124,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1145,7 +1145,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1168,7 +1168,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1189,7 +1189,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1213,7 +1213,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1236,7 +1236,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1261,7 +1261,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1283,7 +1283,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1307,7 +1307,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1330,7 +1330,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1353,7 +1353,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1373,7 +1373,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1397,7 +1397,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1420,7 +1420,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1442,7 +1442,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1462,7 +1462,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1482,7 +1482,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1506,7 +1506,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1529,7 +1529,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1550,7 +1550,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1572,7 +1572,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1595,7 +1595,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1617,7 +1617,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1637,7 +1637,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1660,7 +1660,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1681,7 +1681,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "pattern-checked",
-        "note": "東京外国語大学言語モジュールの金額を尋ねる「ថ្លៃប៉ុន្មាន」の型と照合",
+        "note": "東京外国語大学言語モジュールの金額を尋ねる「ថ្លៃប៉ុន្មាន」の型と照合。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。",
         "url": "https://www.coelang.tufs.ac.jp/mt/km/dmod/class/ja_08.html"
       },
       "languageStatus": "unverified",
@@ -1704,7 +1704,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1728,7 +1728,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1749,7 +1749,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1770,7 +1770,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1792,7 +1792,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1815,7 +1815,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1836,7 +1836,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1858,7 +1858,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1881,7 +1881,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1904,7 +1904,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1924,7 +1924,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1945,7 +1945,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1966,7 +1966,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -1988,7 +1988,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2010,7 +2010,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2035,7 +2035,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2059,7 +2059,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2082,7 +2082,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2102,7 +2102,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2124,7 +2124,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2148,7 +2148,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2170,7 +2170,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2192,7 +2192,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2215,7 +2215,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2238,7 +2238,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2262,7 +2262,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2285,7 +2285,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2308,7 +2308,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2330,7 +2330,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2353,7 +2353,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2375,7 +2375,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2395,7 +2395,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2418,7 +2418,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2440,7 +2440,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2464,7 +2464,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2484,7 +2484,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2507,7 +2507,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2530,7 +2530,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2552,7 +2552,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2574,7 +2574,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2597,7 +2597,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2620,7 +2620,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2643,7 +2643,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2663,7 +2663,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2685,7 +2685,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2708,7 +2708,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2731,7 +2731,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2754,7 +2754,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2777,7 +2777,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2800,7 +2800,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2821,7 +2821,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2844,7 +2844,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2866,7 +2866,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2889,7 +2889,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2912,7 +2912,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2936,7 +2936,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2958,7 +2958,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -2980,7 +2980,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3003,7 +3003,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3026,7 +3026,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3048,7 +3048,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3064,16 +3064,16 @@
       "introducedDay": 25,
       "importance": 2,
       "speaker": "any",
-      "ja": "検査室を見せてください。",
-      "km": "សូមឱ្យខ្ញុំមើលបន្ទប់ពិនិត្យ",
-      "kana": "ソーム・アオイ・クニョム・マウル・ボントプ・ピニット",
+      "ja": "検査室を見せていただけますか。",
+      "km": "តើខ្ញុំអាចមើលបន្ទប់ពិនិត្យបានទេ?",
+      "kana": "タウ・クニョム・アーイ・マウル・ボントプ・ピニット・バーン・テー",
       "cue": "検査室を見せてもらえるよう、頼んでください。",
       "note": "患者さんがいるときは見学を控え、スタッフの案内に従う。",
       "scope": "staff-exchange",
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3096,7 +3096,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3119,7 +3119,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3141,7 +3141,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3164,7 +3164,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3185,7 +3185,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3207,7 +3207,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3230,7 +3230,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3253,7 +3253,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3277,7 +3277,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3300,7 +3300,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3321,7 +3321,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3342,7 +3342,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3364,7 +3364,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3386,7 +3386,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3410,7 +3410,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3432,7 +3432,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3456,7 +3456,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3476,7 +3476,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3500,7 +3500,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3522,7 +3522,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3546,7 +3546,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3567,7 +3567,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3589,7 +3589,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3609,7 +3609,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3632,7 +3632,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3655,7 +3655,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3677,7 +3677,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3700,7 +3700,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3720,7 +3720,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3741,7 +3741,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3763,7 +3763,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3785,7 +3785,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3808,7 +3808,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3830,7 +3830,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3852,7 +3852,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3872,7 +3872,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3894,7 +3894,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3917,7 +3917,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3940,7 +3940,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3960,7 +3960,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -3984,7 +3984,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4008,7 +4008,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4028,7 +4028,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4050,7 +4050,7 @@
       "clinicQuestion": true,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4071,7 +4071,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4095,7 +4095,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4118,7 +4118,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4139,7 +4139,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4159,7 +4159,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4181,7 +4181,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4204,7 +4204,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4225,7 +4225,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4247,7 +4247,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4264,18 +4264,19 @@
       "importance": 2,
       "speaker": "any",
       "ja": "質問は以上です。",
-      "km": "ខ្ញុំសួររួចហើយ",
-      "kana": "クニョム・スオ・ルオッ・ハウイ",
+      "km": "ខ្ញុំគ្មានសំណួរទៀតទេ",
+      "kana": "クニョム・クミアン・ソムヌオ・ティエト・テー",
       "cue": "聞きたいことを聞き終わりました。質問は以上だと伝えてください。",
       "scope": "general",
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
-      "related": []
+      "related": [],
+      "note": "直訳は「もう質問はありません」。"
     },
     {
       "id": "km-0191",
@@ -4292,7 +4293,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4313,7 +4314,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4335,7 +4336,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4358,7 +4359,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4380,7 +4381,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4403,7 +4404,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4424,7 +4425,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4447,7 +4448,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4469,7 +4470,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4489,7 +4490,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4513,7 +4514,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4535,7 +4536,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4557,7 +4558,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4580,7 +4581,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4601,7 +4602,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4623,7 +4624,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4645,7 +4646,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4668,7 +4669,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4689,7 +4690,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4713,7 +4714,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4733,7 +4734,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4756,7 +4757,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4779,7 +4780,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4804,7 +4805,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4828,7 +4829,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4850,7 +4851,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
@@ -4873,7 +4874,7 @@
       "clinicQuestion": false,
       "basis": {
         "type": "ai-draft",
-        "note": "本アプリ用に新規作成した下書き。母語話者による確認が必要。"
+        "note": "本アプリ用に新規作成した下書き。Google翻訳で訳し戻し、意味が合うことを確かめた（2026年12月23日）。母語話者の確認は受けていない。"
       },
       "languageStatus": "unverified",
       "audioStatus": "unverified",
